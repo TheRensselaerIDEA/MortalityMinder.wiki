@@ -21,3 +21,14 @@ To create a new branch, type `git branch <BRANCH NAME>`, with `<BRANCH NAME>` be
 Then, switch to the new branch by typing `git checkout <BRANCH NAME>`. To add this branch to the MortalityMinder GitHub repository, type `git push origin <BRANCH NAME>`. RStudio will prompt you to put in your GitHub username and password, and may ask you to do a `git-config` command so that it knows who authors your future commits.
 
 Verify on GitHub that the branch exists now.
+
+Now, make your changes like you normally do. Once you're ready to commit to the online repository, do the following:
+1. Type `git add -A`
+2. Type `git commit -m "<COMMIT MESSAGE>"`, with <COMMIT MESSAGE> being what your changes are about.
+3. Type `git push`, and put in your username and password if it prompts you to do so.
+
+Verify on GitHub that you see the commits on this branch.
+
+### How to push to `master`
+
+Go on GitHub and make a _pull request_. This will not merge to `master` just yet, but it makes a request. You might have to resolve a _merge conflict_, but that's self explanatory. When someone on the Core App team reviews your pull request, s/he can accept it and the code will be merged to `master`.
