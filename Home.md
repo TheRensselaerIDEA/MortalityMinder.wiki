@@ -1,5 +1,28 @@
 # Welcome to the MortalityMinder wiki!
 
-![](https://i.imgur.com/AJXDKHT.png)
-<p style="alighn:right"><font size="8">Example page displaying Deaths of Despair insights of New York State</font></p>
+<img src="https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/IDEA_logo_500.png"  height="120"/>
+
+## About
+MortalityMinder is a web application built on the R Shiny application framework, written primarily in R, with some functionality written in javascript. It creates highly visual analysis of mortality data provided by CDCWonder and County Health Rankings. You will find live versions of the app at the following locations:
+
+- http://mortalityminder.idea.rpi.edu/ (primary)
+- https://olyerickson.shinyapps.io/mortalityminder/ (secondary)
+
+## User Guide
+- Data
+- Installation
+- Navigating the App
+
+## Analytics and Visualizations
+- Data Processing
+- Model
+- Analytics
+- Visualizations
+
+## Applications
+- Use cases
+- Future work
+
+## Contribution
+- Source control
 
