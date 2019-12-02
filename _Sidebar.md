@@ -1,33 +1,23 @@
 # Navigation
- [Home](Home)
+ - [Home](Home)
 
 ## User Guide 
-
- [Data](Data)
-
- [Installation](Installation)
-
- [Navigating the App](Navigating the App)
+ - [Data](Data)
+ - [Installation](Installation)
+ - [Navigating the App](Navigating-the-App)
 
 ## Analytics and Visualizations
-
- [Data Processing](Data Processing)
-
- [Model](Model)
-
- [Analytics](Analytics)
-
- [Visualizations](Visualizations)
+ - [Data Processing](Data-Processing)
+ - [Model](Model)
+ - [Analytics](Analytics)
+ - [Visualizations](Visualizations)
 
 ## Applications
-
- [Use cases](Use cases)
-
- [Future work](Future work)
+ - [Use cases](Use-cases)
+ - [Future work](Future-work)
 
 ## Contribution
-
- [Source control](Source control)
+ - [Source control](Source-control)
 
 
   
