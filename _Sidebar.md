@@ -15,6 +15,7 @@
 ## Applications
  - [Use cases](Use-cases)
  - [Future work](Future-work)
+ - [R shiny design] (R-shiny-design)
 
 ## Contribution
  - [Source control](Source-control)
