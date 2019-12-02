@@ -15,7 +15,7 @@
 ## Applications
  - [Use cases](Use-cases)
  - [Future work](Future-work)
- - [R shiny design] (R-shiny-design)
+ - [R shiny design](https://github.com/TheRensselaerIDEA/MortalityMinder/wiki/R-shiny-design)
 
 ## Contribution
  - [Source control](Source-control)
