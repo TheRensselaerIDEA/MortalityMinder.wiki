@@ -2,6 +2,8 @@
 
 ### Nationwide death rates (counties)
 
+![Nationwide death rates (counties)](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/national.png)
+
 The nationwide plot clusters the death rate data for all counties in the United States of America where lighter shades describe lower death rates while darker colors describe higher death rates. The plot describes mortality rate per 100,000 for people ages 25-to 64 due to various causes of death for three year periods for counties.
 
 The user can switch back and forth between the various three year periods:
