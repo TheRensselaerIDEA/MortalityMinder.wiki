@@ -1,4 +1,4 @@
-# Welcome to the MortalityMinder wiki!
+# Mortality Minder wiki
 
 <img src="https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/IDEA_logo_500.png"  height="120"/>
 
@@ -9,8 +9,8 @@ MortalityMinder is a web application built on the R Shiny application framework,
 - https://olyerickson.shinyapps.io/mortalityminder/ (secondary)
 
 ## User Guide
-- Data
-- Installation
+- [Data](Data)
+- [Installation](Installation)
 - Navigating the App
 
 ## Analytics and Visualizations
