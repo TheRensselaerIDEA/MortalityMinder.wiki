@@ -14,7 +14,9 @@ The user can switch back and forth between the various three year periods:
 - 2012-2014
 - 2015-2017.
 
-### Nationwide death rates (state and county)
+### Nationwide death rates (state and country)
+
+![Nationwide death rates (state and country)](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/trend_state_national.png)
 
 The line plot describes the increase/decrease of mortality rate per 100K people for both United States of America and the selected state from the year period 2000-2002 to 2015-2017.
 
@@ -22,16 +24,30 @@ The line plot describes the increase/decrease of mortality rate per 100K people 
 
 ### Mortality rate
 
+![Mortality rate](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/mortality_rates.png)
+
 ### Geo clusters
+
+![Geo cluster](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/geo_clsuters.png)
 
 ### Mortality trend
 
+![Mortality trend](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/mortality_trend.png)
+
 ### Top factors
+
+![Top factors](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/factors_for_death.png)
 
 # Feature View
 
 ### Box plot
 
+![Boxplot relation](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/boxplot_relation.png)
+
 ### Scatter plot
 
+![County cluster](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/county_cluster.png)
+
 ### Factor distribution
+
+![Factor distribution](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/determinant_distribution.png)
