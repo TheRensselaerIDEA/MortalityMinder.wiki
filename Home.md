@@ -11,18 +11,17 @@ MortalityMinder is a web application built on the R Shiny application framework,
 ## User Guide
 - [Data](Data)
 - [Installation](Installation)
-- Navigating the App
+- [Navigating the App](Navigating-the-App)
 
 ## Analytics and Visualizations
-- Data Processing
-- Model
-- Analytics
-- Visualizations
+- [Data Processing](Data-Processing)
+- [Model](Model)
+- [Analytics](Analytics)
+- [Visualizations](Visualizations)
 
 ## Applications
-- Use cases
-- Future work
+- [Use cases](Use-cases)
+- [Future work](Future-work)
 
 ## Contribution
-- Source control
-
+- [Source control](Source-control)
