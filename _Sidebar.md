@@ -1,5 +1,5 @@
 # Navigation
- - [MORTALITYMINDER](MORTALITYMINDER)
+ - [MORTALITYMINDER](Home)
 
 ## User Guide 
  - [Data](Data)
