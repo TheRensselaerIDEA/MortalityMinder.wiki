@@ -34,7 +34,7 @@ MM can be run from the public web locations; no user installation is required to
 
 MM utilizes the R Shiny platform for web interactivity; most of the visualizations presented in MM are generated in real time based on data loaded when the app is launched. Data analysts and software engineers familiar with the R language and reactive coding via Shiny will have no problem customizing the code as required. MM's overall web layout utilizes a standard Javascript UI framework which is easily customized to modify the overall style of the app.
 
-ACKNOWLEDGEMENTS
+## ACKNOWLEDGEMENTS
 MortalityMinder was created by undergraduate participants in the Data INCITE Lab at Rensselaer Polytechnic Institute with support from the United Health Foundation and the Rensselaer Institute for Data Exploration and Applications. MortalityMinder was directed by Kristin P. Bennett and John S. Erickson.
 
 The MortalityMinder Team would like to thank Jim Hendler, Director, The Rensselaer IDEA, and Curt Breneman, Dean of the School of Science at Rensselaer for their support and encouragement.
