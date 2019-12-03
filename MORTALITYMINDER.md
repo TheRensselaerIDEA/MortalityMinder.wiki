@@ -40,23 +40,3 @@ MortalityMinder was created by undergraduate participants in the Data INCITE Lab
 The MortalityMinder Team would like to thank Jim Hendler, Director, The Rensselaer IDEA, and Curt Breneman, Dean of the School of Science at Rensselaer for their support and encouragement.
 Please send questions and comments about MortalityMinder to: [erickj4@rpi.edu](mailto:erickj4@rpi.edu).
 
-***
-
-
-## User Guide
-- [Data](Data)
-- [Installation](Installation)
-- [Navigating the App](Navigating-the-App)
-
-## Analytics and Visualizations
-- [Data Processing](Data-Processing)
-- [Model](Model)
-- [Analytics](Analytics)
-- [Visualizations](Visualizations)
-
-## Applications
-- [Use cases](Use-cases)
-- [Future work](Future-work)
-
-## Contribution
-- [Source control](Source-control)
