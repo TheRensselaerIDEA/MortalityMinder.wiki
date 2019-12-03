@@ -2,20 +2,46 @@
 
 The app relies mainly on two data sources:
 
-* CDC Wonder Mortality Data
+* CDC WONDER Mortality Data
 * County Health Ranking Social Determinants Data
 
 The county health ranking data set is the aggregation of multiple data set, which will be listed below.
 
-### *+ CDC Wonder Mortality*
+### CDC WONDER Mortality
 
-CDC Wonder Mortality database stores the detailed county-level annual reports of the number of death, death rate, population and urbanization level, grouped by causes of death. We downloaded the raw data from *Detailed Mortality*, in the form of `txt` file from the official website. Then the raw data files were fed into loaders, which will be discussed below, for further *transformation* and *imputation*.
+The [CDC WONDER Mortality database](https://wonder.cdc.gov/) stores the detailed county-level annual reports of the number of death, death rate, population and urbanization level, grouped by causes of death. We downloaded the raw data from *Detailed Mortality*, in the form of `txt` file from the official website. Then the raw data files were fed into loaders, which will be discussed below, for further *transformation* and *imputation*.
 
-#### **Download Links**
+### Community Health Rankings Sources
 
-https://wonder.cdc.gov/ucd-icd10.html
+* [American Community Survey: 5-year Estimates](http://factfinder2.census.gov/)
+* [Area Health Resource File: American Medical Association](https://data.hrsa.gov/data/download)
+* [Behavioral Risk Factor Surveillance System](https://www.cdc.gov/brfss/)
+* [Bureau of Labor Statistics](http://www.bls.gov/lau/tables.htm)
+* [Business Analyst, Delorme map data, ESRI, & US Census Tigerline Files](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-geodatabase-file.html)
+* [CDC Diabetes Interactive Atlas](https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html)
+* [US Census Population Estimates](https://www.census.gov/programs-surveys/popest.html)
+* [CMS: National Provider Identification](http://download.cms.gov/nppes/NPI_Files.html)
+* [Comprehensive Housing Affordability Strategy (CHAS) data](https://www.huduser.gov/portal/datasets/cp.html)
+* [US Census County Business Patterns](https://www.census.gov/data/datasets/2016/econ/cbp/2016-cbp.html)
+* [EDFacts](http://www2.ed.gov/about/inits/ed/edfacts/data-files/index.html)
+* [Environmental Public Health Tracking Network](https://ephtracking.cdc.gov/DataExplorer/)
+* [Fatality Analysis Reporting System](ftp://ftp.nhtsa.dot.gov/fars/)
+* [Map the Meal Gap](https://map.feedingamerica.org/)
+* [CMS: Mapping Medicare Disparities Tool](https://data.cms.gov/mapping-medicare-disparities)
+* [National Center for Health Statistics: Mortality files](https://www.cdc.gov/nchs/nvss/deaths.htm)
+* [National Center for Health Statistics: Natality files](https://wonder.cdc.gov/natality.html)
+* [National Center for Education Statistics](http://nces.ed.gov/ccd/elsi/tableGenerator.aspx)
+* [National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention](https://gis.cdc.gov/grasp/nchhstpatlas/main.html?value=atlas)
+* [Small Area Health Insurance Estimates](https://www.census.gov/data/datasets/time-series/demo/sahie/estimates-acs.html)
+* [Small Area Income and Poverty Estimates](https://www.census.gov/data/datasets/2017/demo/saipe/2017-state-and-county.html)
+* [FBI: Uniform Crime Reporting](http://www.icpsr.umich.edu/icpsrweb/NACJD/series/57/studies?archive=NACJD&sortBy=7) 
+* [USDA: Food Environment Atlas](https://www.ers.usda.gov/data-products/food-environment-atlas/)
 
-#### **Grouping Variables for Query**
+#### Data Download Links
+
+[CDC WONDER](https://wonder.cdc.gov/ucd-icd10.html)
+
+#### Grouping Variables for Query
 
 We group results by *State*, *County*, and *2013 Urbanization* for the table layout. Then we consider all states for analysis. We consider all genders, races, and Hispanic origin, but only for ages from *25-64*. We select years from 2000-2017 in six three-year-block (`2000-2002`, `2003-2005`, ..., `2015-2017`). We select all weekdays and places no matter if the body was autopsied. We choose four striking cause of death for our analysis, detailed below. 
 
