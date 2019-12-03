@@ -11,6 +11,8 @@ The county health ranking data set is the aggregation of multiple data set, whic
 
 The [CDC WONDER Mortality database](https://wonder.cdc.gov/) stores the detailed county-level annual reports of the number of death, death rate, population and urbanization level, grouped by causes of death. We downloaded the raw data from *Detailed Mortality*, in the form of `txt` file from the official website. Then the raw data files were fed into loaders, which will be discussed below, for further *transformation* and *imputation*.
 
+[CDC WONDER Download](https://wonder.cdc.gov/ucd-icd10.html)
+
 ### Community Health Rankings Sources
 
 * [American Community Survey: 5-year Estimates](http://factfinder2.census.gov/)
@@ -37,19 +39,16 @@ The [CDC WONDER Mortality database](https://wonder.cdc.gov/) stores the detailed
 * [FBI: Uniform Crime Reporting](http://www.icpsr.umich.edu/icpsrweb/NACJD/series/57/studies?archive=NACJD&sortBy=7) 
 * [USDA: Food Environment Atlas](https://www.ers.usda.gov/data-products/food-environment-atlas/)
 
-#### Data Download Links
-
-[CDC WONDER](https://wonder.cdc.gov/ucd-icd10.html)
 
 #### Grouping Variables for Query
 
 We group results by *State*, *County*, and *2013 Urbanization* for the table layout. Then we consider all states for analysis. We consider all genders, races, and Hispanic origin, but only for ages from *25-64*. We select years from 2000-2017 in six three-year-block (`2000-2002`, `2003-2005`, ..., `2015-2017`). We select all weekdays and places no matter if the body was autopsied. We choose four striking cause of death for our analysis, detailed below. 
 
-#### **Cause of Death Selected**
+#### Cause of Death Filtering
 
 The cause of death is selected based on the *ICD-10* code. Currently, the selected causes of deaths are: Despair (F10-F19, X40-X49, X60-X84, Y10-Y19), Cancer(C00-C97), Cardiovascular Disease(I00-I99), Assault(X85-Y09), and a high-level overview of All-Cause of Death. The primary reason for choosing these causes of deaths is: (**Insert Detailed Reasons Here**).
 
-#### **Other Restrictions**
+#### Other Restrictions
 
 1. Aside from causes of death, only the records with age ranging from **25-64** are selected the reasons are as follows:
 (**Insert Detailed Reasons Here**)
