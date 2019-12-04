@@ -1,24 +1,27 @@
 # Navigation
  - [MORTALITYMINDER](Home)
 
-## User Guide 
- - [Data](Data)
- - [Installation](Installation)
- - [Navigating the App](Navigating-the-App)
+## User Guide
+ - [Nationwide View](Nationwide)
+ - [State View](State)
+ - [Factor View](Factor)
+ - [Project Overview](About)
+ - [MortalityMinder FAQs](FAQs)
 
-## Analytics and Visualizations
- - [Data Processing](Data-Processing)
+## Methods
+ - [Data Utilization and Preparation](Data-Processing)
  - [Model](Model)
  - [Analytics](Analytics)
  - [Visualizations](Visualizations)
+ - [Open Source Architecture](Architecture)
 
 ## Applications
  - [Use cases](Use-cases)
  - [Future work](Future-work)
- - [R shiny design](https://github.com/TheRensselaerIDEA/MortalityMinder/wiki/R-shiny-design)
 
-## Contribution
+## Developer Guide 
+ - [Data](Data)
+ - [Installation](Installation)
+ - [Navigating the App](Navigating-the-App)
  - [Source control](Source-control)
 
-
-  
