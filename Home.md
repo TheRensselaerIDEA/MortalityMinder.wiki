@@ -1,8 +1,8 @@
 # MORTALITYMINDER
 Mortality rates are rising in the United State with significant community and regional variations. MortalityMinder (MM) is a web-based visualization tool that enables interactive exploration of social, economic and geographic factors associated with premature mortality among mid-life adults ages 25-64 across the United States. Using authoritative data from the CDC and other sources, MM is a publicly-available, open source, easily maintained tool designed to help health policy decision makers in the public and private sectors identify and address unmet healthcare needs, healthcare costs, and healthcare utilization.
 
-- http://mortalityminder.idea.rpi.edu/ (primary)
-- https://olyerickson.shinyapps.io/mortalityminder/ (secondary)
+- http://mortalityminder.idea.rpi.edu
+
 
 ## DATA UTILIZATION AND PREPARATION
 MortalityMinder uses county-level mortality rates and social and economic factors measurements available from well-known public portals. Mortality rates from 2000-2017 are obtained through the [CDC WONDER](https://wonder.cdc.gov/mcd.html) portal, the definitive source of mortality information in the United States. Social factors data for 2015-2017 are obtained through [County Health Rankings](https://www.countyhealthrankings.org/) (CHR), an aggregate of county level data curated by the Robert Wood Johnson Foundation. MM considers 168 factors from twenty (20) sources, including datasets such as [AHRF](https://data.hrsa.gov/topics/health-workforce/ahrf), [BRFSS](https://www.cdc.gov/brfss/index.html), the [Bureau of Labor Statistics](https://www.bls.gov/data/), the [FBI](https://www.icpsr.umich.edu/icpsrweb/NACJD/series/57/studies?archive=NACJD&sortBy=7), and many others. This version of MM focuses on midlife deaths attributed to leading causes of death including 'Deaths of Despair', 'Cardiovascular', 'Cancer' and 'All Causes', but the approach can be readily generalized to any health problem of interest.
