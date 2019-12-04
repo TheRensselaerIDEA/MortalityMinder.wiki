@@ -10,8 +10,7 @@
 
 ## Methods
  - [Data Utilization and Preparation](Data-Processing)
- - [Model](Model)
- - [Analytics](Analytics)
+ - [Analytics](Model)
  - [Visualizations](Visualizations)
  - [Open Source Architecture](Architecture)
 
