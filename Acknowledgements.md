@@ -1,1 +1,0 @@
-Students, directors, support, and advisory board
