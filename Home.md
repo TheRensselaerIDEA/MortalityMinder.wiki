@@ -11,7 +11,9 @@ MortalityMinder uses county-level mortality rates and social and economic factor
 Age-specific mortality rates were calculated in three-year chunks to allow more robust estimation by considering multiple years. MM aims to capture the actual experience of mortality by Americans in a community, so our analysis does not age-adjust. In the future, age-adjustment could easily be added to MM. To provide for more complete data for effective visualizations, county mortality rates that are suppressed to preserve privacy by CDC WONDER were imputed using the [Amelia package](https://cran.r-project.org/web/packages/Amelia/index.html) for R. [Multiple imputation](https://cran.r-project.org/web/packages/mice/index.html) could be added to the analysis in the future. Details of data sources and preparation are available at: 
 https://github.com/TheRensselaerIDEA/MortalityMinder/wiki/data/
 
-### Factors
+### Filtering Out of some Factors
+Not all the 168 factors obtained from various sources were relevant. So instead of using all the 168 factors in determining which factors are associated with mortality, the less relevant factors were filtered out using the Benjamin-Hochberg method for multiple hypothesis testing. 
+
 
 ## INNOVATION
 MortalityMinder enables users to dynamically investigate county and regional variations within mortality trends at the national, state, and local levels and the social determinants and other factors associated with these trends. MM prioritizes and visualizes the most significant factors associated with higher risks for each cause of death and allows the user to explore individual factors include its relation to the selected cause at a county level for each state, and the distribution of those factors within each state.
