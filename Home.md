@@ -12,8 +12,7 @@ Age-specific mortality rates were calculated in three-year chunks to allow more 
 https://github.com/TheRensselaerIDEA/MortalityMinder/wiki/data/
 
 ### Filtering Out of some Factors
-Not all the 168 factors obtained from various sources were relevant. So instead of using all the 168 factors in determining which factors are associated with mortality, the less relevant factors were filtered out using the Benjamin-Hochberg method for multiple hypothesis testing. 
-
+Not all 168 factors that were obtained from various sources were used in determining which factors are associated with mortality. The less relevant factors were filtered out using the Benjamin-Hochberg method for multiple hypothesis testing and only kept the most relevant factors. After filtering out the less relevant factors, only 72  factors that were relevant remained and were used in the analysis. 
 
 ## INNOVATION
 MortalityMinder enables users to dynamically investigate county and regional variations within mortality trends at the national, state, and local levels and the social determinants and other factors associated with these trends. MM prioritizes and visualizes the most significant factors associated with higher risks for each cause of death and allows the user to explore individual factors include its relation to the selected cause at a county level for each state, and the distribution of those factors within each state.
