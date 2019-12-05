@@ -4,7 +4,7 @@ To start out with, we click on the link on the page entitled MORTALITYMINDER. Yo
 
 ![Landing Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/Landing_Page_1.PNG)
 
-Next, we go over the very basics of using it. On the top left, you should see a grey bar. On the left of the grey bar, there will be a state name. On the right of the grey bar, there will be a cause of death (the default is usually Deaths of Despair). 
+Next, we go over the very basics of using it. On the top left, you should see a grey bar (orange arrow). On the left of the grey bar, there will be a state name (red arrow). On the right of the grey bar, there will be a cause of death (the default is usually Deaths of Despair) - see blue arrow. 
 
 ![Grey Bar](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/grey_bar.PNG)
 
