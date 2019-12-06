@@ -17,13 +17,18 @@ MORTALITYMINDER was developed using R version 3.6.0 (2019-04-26), running on Cen
 ## About R Shiny
 [Shiny](https://shiny.rstudio.com/) is an open source R package that provides an elegant and powerful web framework for building web applications using R. Shiny is a framework for turning analyses into interactive web applications without requiring extensive HTML, CSS, or JavaScript knowledge. Shiny does allow Shiny app developers to extend apps with CSS themes, htmlwidgets, and JavaScript actions, capabilities that the MORTALITYMINDER team took full advantage of. 
 
-MORTALITYMINDER was deployed using R Shiny Server on a CentOS 7 virtual server at [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/). For redundancy and to demonstrate compatibility with other hosting alternatives, MORTALITYMINDER has also been deployed "in the Cloud" at [https://olyerickson.shinyapps.io/mortalityminder/](https://olyerickson.shinyapps.io/mortalityminder/)
+MORTALITYMINDER was deployed using R Shiny Server () on a CentOS 7 virtual server at [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/). For redundancy and to demonstrate compatibility with other hosting alternatives, MORTALITYMINDER has also been deployed "in the Cloud" at [https://olyerickson.shinyapps.io/mortalityminder/](https://olyerickson.shinyapps.io/mortalityminder/)
 
 ## MORTALITYMINDER R Implementation
 
-### Data Ingest
+### Data Selection and Download
+*Discuss e.g. CDC WONDER selection and download; CHR selection and download*
 
-### Loaders, Data Preparation and Imputation
+### Data Loaders, Preparation and Imputation
+* Discuss github directory structure *
+* Discuss common function of "loader" files *
+* Discuss purpose of saving to `Rds` files (ie direct binary load of data) *
+* Discuss imputation: for what purpose and our strategy *
 
 ### R Shiny: Server
 
