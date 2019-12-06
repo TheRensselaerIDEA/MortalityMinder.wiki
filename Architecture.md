@@ -25,12 +25,13 @@ MORTALITYMINDER was deployed using R Shiny Server () on a CentOS 7 virtual serve
 *Discuss e.g. CDC WONDER selection and download; CHR selection and download*
 
 ### Data Loaders, Preparation and Imputation
-* Discuss github directory structure *
-* Discuss common function of "loader" files *
-* Discuss purpose of saving to `Rds` files (ie direct binary load of data) *
-* Discuss imputation: for what purpose and our strategy *
+*Discuss github directory structure*
+*Discuss common function of "loader" files*
+*Discuss purpose of saving to `Rds` files (ie direct binary load of data)*
+*Discuss imputation: for what purpose and our strategy*
 
 ### R Shiny: Server
+R Shiny applications have two 
 
 ### R Shiny: User Interface
 
