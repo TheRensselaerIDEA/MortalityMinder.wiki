@@ -2,6 +2,8 @@ The first thing we see is a brief description in the top left. It should tell yo
 
 ![Page 2 - 1](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_1.PNG)
 
+Below the description, there is a map. This map displays the counties by their "risk group" (typically high, medium, or low). The map is also interactive. If you click on a county the death rates from 2000-2017 will appear as a grey line on the graph next to the map.
+
 ![Page 2 - 2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_2.PNG)
 
 ![Page 2 - 3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_3.PNG)
