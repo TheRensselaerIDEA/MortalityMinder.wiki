@@ -21,3 +21,12 @@ MORTALITYMINDER was deployed using R Shiny Server on a CentOS 7 virtual server a
 
 ## MORTALITYMINDER R Implementation
 
+### Data Ingest
+
+### Loaders, Data Preparation and Imputation
+
+### R Shiny: Server
+
+### R Shiny: User Interface
+
+### Web Interface Framework: Fullpage.js
