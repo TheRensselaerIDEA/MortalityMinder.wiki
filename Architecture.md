@@ -2,7 +2,7 @@
 
 ## Overview
 
-![MortalityMinder Open Source Architecture](http://orion.tw.rpi.edu/~olyerickson/MM_Architecture_Dec2019.png)
+![MortalityMinder Open Source Architecture](http://orion.tw.rpi.edu/~olyerickson/MMArchitecture_Dec2019.png)
 
 
 ## About R
