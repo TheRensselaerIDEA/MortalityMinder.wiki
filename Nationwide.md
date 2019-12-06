@@ -20,3 +20,5 @@ On the right of the map, you will see a graph. It shows trend-lines for the stat
 
 ![Green-Line Graph](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/green_line_graph.PNG)
 
+On the far right, you will see an arrow. Click to turn the page.
+![Turn Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/turn_page.PNG)
