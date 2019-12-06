@@ -18,4 +18,6 @@ On the far right side, you will see a lollipop chart. This shows the results fro
 
 ![Page 2 - 5](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_5.PNG)
 
+If you click on the round portion of a factor, it will take you to the next page, which will have an in-depth look at the factor you clicked on. If you simply wish to turn the page, the black arrow on the side should do the trick.
+
 ![Page 2 - 6](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_6.PNG)
