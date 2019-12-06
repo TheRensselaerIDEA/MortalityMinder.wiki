@@ -1,6 +1,6 @@
 # MORTALITYMINDER ARCHITECTURE
 
-![MortalityMinder Open Source Architecture](file:///home/olyerickson/Downloads/AHRQ%20Final%20Submission%20(Dec%202019).png)
+![MortalityMinder Open Source Architecture](http://orion.tw.rpi.edu/~olyerickson/MM_Architecture_Dec2019.png)
 
 
 ## Overview
