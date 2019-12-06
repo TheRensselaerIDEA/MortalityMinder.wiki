@@ -6,6 +6,8 @@ Below the description, there is a map. This map displays the counties by their "
 
 ![Page 2 - 2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_2.PNG)
 
+On the top of the center portion, you will notice a map in shades of red. The red shown gives you an idea of the death rate in that county. This map is also interactive. If you click on one of the year buttons, it will change its' coloring to match the death rates for the particular year range that was selected.
+
 ![Page 2 - 3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_3.PNG)
 
 ![Page 2 - 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_4.PNG)
