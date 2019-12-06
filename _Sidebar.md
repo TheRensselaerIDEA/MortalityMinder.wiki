@@ -19,6 +19,7 @@
  - [Future work](Future-work)
 
 ## Developer Guide 
+ - [Architecture](Architecture)
  - [Data](Data)
  - [Installation](Installation)
  - [Navigating the App](Navigating-the-App)
