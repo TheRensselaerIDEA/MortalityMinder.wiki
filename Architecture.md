@@ -10,11 +10,14 @@ R is an open source language and environment for statistical computing and graph
 
 One of R’s strengths is the ease with which well-designed visualizations and publication-quality plots can be produced, including mathematical symbols and formulae where needed. 
 
-R is available as Free Software under the terms of the Free Software Foundation’s GNU General Public License in source code form. It compiles and runs on a wide variety of UNIX platforms and similar systems (including FreeBSD and Linux), Windows and MacOS. 
+R is available as Free Software under the terms of the Free Software Foundation’s GNU General Public License in source code form. It compiles and runs on a wide variety of UNIX platforms and similar systems (including FreeBSD and Linux), Windows and MacOS. For more information about R, see the [R Project web site.](https://www.r-project.org/about.html)
 
 MORTALITYMINDER was developed using R version 3.6.0 (2019-04-26), running on CentOS 7. 
 
 ## About R Shiny
+[Shiny](https://shiny.rstudio.com/) is an open source R package that provides an elegant and powerful web framework for building web applications using R. Shiny is a framework for turning analyses into interactive web applications without requiring extensive HTML, CSS, or JavaScript knowledge. Shiny does allow Shiny app developers to extend apps with CSS themes, htmlwidgets, and JavaScript actions, capabilities that the MORTALITYMINDER team took full advantage of. 
 
+MORTALITYMINDER was deployed using R Shiny Server on a CentOS 7 virtual server at [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/). For redundancy and to demonstrate compatibility with other hosting alternatives, MORTALITYMINDER has also been deployed "in the Cloud" at [https://olyerickson.shinyapps.io/mortalityminder/](https://olyerickson.shinyapps.io/mortalityminder/)
 
 ## MORTALITYMINDER R Implementation
+
