@@ -6,8 +6,8 @@ This is easily fixed. Simply press [Ctrl] + [-] (the brackets indicate keys, the
 
 First, try restarting the app. The app has occasional issues and probably a few bugs. Please let us know in GitHub.
 
-The loading is a taking a bit, is that normal?
+* The loading is a taking a bit, is that normal?
 
-* Yes, although the loading time should not take longer than about 15 to 60 seconds.
+Yes, although the loading time should not take longer than about 15 to 60 seconds.
 
 Let us know if you have any other questions...
