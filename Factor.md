@@ -2,9 +2,15 @@ This page contains and in-depth view of the factor(s). On the left, you'll see t
 
 ![Page 3 - 1](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_1.PNG)
 
+Here, we a have a standard box-plot. It has nothing to click.
+
 ![Page 3 - 2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_2.PNG)
 
+Here we have the dot plot, there is also nothing to click here. Each dot represents a county.
+
 ![Page 3 - 3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_3.PNG)
+
+
 
 ![Page 3 - 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_4.PNG)
 
