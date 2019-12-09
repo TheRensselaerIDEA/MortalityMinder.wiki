@@ -1,3 +1,5 @@
+This page contains and in-depth view of the factor(s). On the left, you'll see the Lollipop Graph from before. The mouse-over will still give you a brief description of the data, however if you click on the round dot, it will change the graphs to show the data for the feature you have selected.
+
 ![Page 3 - 1](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_1.PNG)
 
 ![Page 3 - 2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_2.PNG)
