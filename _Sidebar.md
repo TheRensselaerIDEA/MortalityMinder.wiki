@@ -24,4 +24,4 @@
  - [Installation](Installation)
  - [Navigating the App](Navigating-the-App)
  - [Source control](Source-control)
-
+ - [Copyright](Copyright)
