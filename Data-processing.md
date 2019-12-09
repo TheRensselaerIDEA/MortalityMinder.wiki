@@ -1,3 +1,5 @@
+For more information about the data sources we used in the app, please refer to [`Data`](Data) section under `Developer's guide`.
+
 Before carrying out analysis and corresponding data visualization, we need to use *loaders* to transform the raw data files first. There are several reasons for doing this instead of importing the raw data files directly:
 
 * Common factors or identifiers, e.g. county names, have to have the same string representations as well as the same data types.
