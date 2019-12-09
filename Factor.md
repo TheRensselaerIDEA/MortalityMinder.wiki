@@ -14,6 +14,8 @@ Here we have an in-depth description of our selected factor and some key statist
 
 ![Page 3 - 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_4.PNG)
 
+This is a map of counties. Clicking on a county will give you some basic statistics about the mortality rate (whether it rose or not) on the top of the graph and the factor (shown on the right of the graph). Clicking on a county will also turn its' point grey on the adjacent dot plot. 
+
 ![Page 3 - 5](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_5.PNG)
 
 ![Page 3 - 6](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_6.PNG)
