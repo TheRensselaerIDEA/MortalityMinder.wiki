@@ -1,20 +1,17 @@
 # MORTALITYMINDER
 Mortality rates are rising in the United State with significant community and regional variations. MortalityMinder (MM) is a web-based visualization tool that enables interactive exploration of social, economic and geographic factors associated with premature mortality among mid-life adults ages 25-64 across the United States. Using authoritative data from the CDC and other sources, MM is a freely available, publicly-accessible, open source, easily maintained tool designed to help healthcare payers, providers and policy makers at the national, state, county and community levels identify and address unmet healthcare needs, healthcare costs, and healthcare utilization.
 
-- http://mortalityminder.idea.rpi.edu
+- http://mortalityminder.idea.rpi.edu (primary site)
+- https://olyerickson.shinyapps.io/mortalityminder/ (backup site)
 
 
 ## DATA UTILIZATION AND PREPARATION
 MortalityMinder uses county-level mortality rates and social and economic factors measurements available from well-known public portals. Mortality rates from 2000-2017 are obtained through the [CDC WONDER](https://wonder.cdc.gov/mcd.html) portal, the definitive source of mortality information in the United States. Social factors data for 2015-2017 are obtained through [County Health Rankings](https://www.countyhealthrankings.org/) (CHR), an aggregate of county level data curated by the Robert Wood Johnson Foundation. MM considers 168 factors from twenty (20) sources, including datasets such as [AHRF](https://data.hrsa.gov/topics/health-workforce/ahrf), [BRFSS](https://www.cdc.gov/brfss/index.html), the [Bureau of Labor Statistics](https://www.bls.gov/data/), the [FBI](https://www.icpsr.umich.edu/icpsrweb/NACJD/series/57/studies?archive=NACJD&sortBy=7), and many others. This version of MM focuses on midlife deaths attributed to leading causes of death including 'Deaths of Despair', 'Cardiovascular', 'Cancer' and 'All Causes', but the approach can be readily generalized to any health problem of interest.
 
+Not all 168 factors obtained from various sources were used in determining which factors are associated with mortality. Less-relevant factors were filtered out, first using the [Benjamin-Hochberg Method](https://link.springer.com/referenceworkentry/10.1007%2F978-1-4419-9863-7_1215) for multiple hypothesis testing (reducing the number to approx. 90) followed by other methods, with only the most relevant factors (approx 70) ultimately being used in the analysis. 
 
 Age-specific mortality rates were calculated in three-year chunks to allow more robust estimation by considering multiple years. MM aims to capture the actual experience of mortality by Americans in a community, so our analysis does not age-adjust. In the future, age-adjustment could easily be added to MM. To provide for more complete data for effective visualizations, county mortality rates that are suppressed to preserve privacy by CDC WONDER were imputed using the [Amelia package](https://cran.r-project.org/web/packages/Amelia/index.html) for R. [Multiple imputation](https://cran.r-project.org/web/packages/mice/index.html) could be added to the analysis in the future. Details of data sources and preparation are available at: 
 https://github.com/TheRensselaerIDEA/MortalityMinder/wiki/data/
-
-### Filtering Out some Factors
-Not all 168 factors that were obtained from various sources were used in determining which factors are associated with mortality. The less relevant factors were filtered out using the Benjamin-Hochberg method for multiple hypothesis testing and only kept the most relevant factors. After filtering out the less relevant factors, only 72  factors that were relevant remained and were used in the analysis. 
-
-Not all determinants were filtered out using the Benjamin-Hochberg method. After applying the Benjamin-Hochberg method, the list of determinants went from 168 to 91. The rest of the determinants were then filtered out..... 
 
 ## INNOVATION
 MortalityMinder enables users to dynamically investigate county and regional variations within mortality trends at the national, state, and local levels and the social determinants and other factors associated with these trends. MM prioritizes and visualizes the most significant factors associated with higher risks for each cause of death and allows the user to explore individual factors include its relation to the selected cause at a county level for each state, and the distribution of those factors within each state.
