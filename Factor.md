@@ -10,7 +10,7 @@ Here we have the dot plot, there is also nothing to click here. Each dot represe
 
 ![Page 3 - 3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_3.PNG)
 
-
+Here we have an in-depth description of our selected factor and some key statistics below the description. We'll get back to all of the drop-down menus
 
 ![Page 3 - 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_4.PNG)
 
