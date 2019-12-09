@@ -18,6 +18,10 @@ This is a map of counties. Clicking on a county will give you some basic statist
 
 ![Page 3 - 5](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_5.PNG)
 
+Now, we have three circles here. The two on the top half (Lollipop Graph and drop-down) are ways of changing the factor you are examining. The Lollipop chart allows you to click the top factors. The drop-down menu will allow you to select whichever factor you please. You can also use the drop-down at the very top in the grey bar to change the state and cause of death any time you please.
+
 ![Page 3 - 6](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_6.PNG)
+
+To change pages and see the project overview, click on the black arrow.
 
 ![Page 3 - 7](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page3_7.PNG)
