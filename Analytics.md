@@ -1,4 +1,4 @@
-Overview of clustering/other ML methods used.
+##Overview of Clustering and Other ML Methods Used##
 
 To analyze the death rate(s) in a meaningful manner, we decided to cluster our data. For clustering, we ended up using k-means clustering, although diana was also shown to be rather effective for some parts of the data. There is a clustering function for both k-means and diana, although we eventually settled on k-means. K-means basically tries to group data points into clusters that are the shortest distance from the other points in the cluster. Diana clusters by starting out in one giant cluster and then attempting to partition the data. Both results produce similar numbers of clusters. We chose K-means because it is easier to add to clusters after we impute the data with k-means than with diana. As a side note, for the factors, we analyzed before we imputed. This is because the factors are used to impute the data and the imputed data is not reliable for analysis.
 
