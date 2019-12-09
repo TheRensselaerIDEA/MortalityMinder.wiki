@@ -9,7 +9,6 @@
  - [MortalityMinder FAQs](FAQs)
 
 ## Methods
- - [Data Sources](Data)
  - [Data Utilization and Preparation](Data-Processing)
  - [Analytics](Analytics)
  - [Visualizations](Visualizations)
