@@ -1,6 +1,6 @@
 # Let's begin!
 
-To start, click on the link on the top left of the page entitled: "MORTALITYMINDER". Following this the site will navigate to the page called "Nationwide View". It looks like this:
+To start, click on the hyperlinked logo on the top left of the page entitled: "MORTALITYMINDER". Following this the site will navigate to the page called "Nationwide View". It looks like this:
 
 ![Landing Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/Landing_Page_1.PNG)
 
