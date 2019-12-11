@@ -1,16 +1,16 @@
 # Let's begin!
 
-To start with, we click on the link on the first page entitled "MORTALITYMINDER". You will end up on the page called "Nationwide View". It looks like this:
+To start with click on the link on the top left of the page entitled: "MORTALITYMINDER". Following this the site will navigate to the page called "Nationwide View". It looks like this:
 
 ![Landing Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/Landing_Page_1.PNG)
 
 
-Next, we go over the very basics of using it. On the top left, you should see a grey bar (orange arrow). On the left of the grey bar, there will be a state name (red arrow). On the right of the grey bar, there will be a cause of death (the default is usually Deaths of Despair) - see blue arrow. 
+Next, we will review the functionality of this page. On the top, you will see a grey bar (orange arrow). To the right of the grey bar, there will be a state name (red arrow). To the right of the state name, there will be a cause of death (blue arrow). For state name and cause of death you can click the drop down to change the parameter.    
 
 ![Grey Bar](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/grey_bar.PNG)
 
 
-There is a grey column on the far left with a basic summary of our app and some very simple instructions.
+There is a grey column on the far left of the page. It contains a brief summary of our app and some concise instructions.
 
 ![Grey Column](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/grey_column.PNG)
 
