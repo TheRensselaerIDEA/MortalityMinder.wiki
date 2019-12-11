@@ -25,5 +25,5 @@ To the right of the map and circled in red, you will see a graph. It plots the t
 ![Green-Line Graph](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/green_line_graph.PNG)
 
 
-On the far right and circled in red, There is an arrow. Click the arrow to turn the page.
+On the far right and circled in red, there is an arrow. Click the arrow to turn the page.
 ![Turn Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/turn_page.PNG)
