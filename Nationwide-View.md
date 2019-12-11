@@ -15,15 +15,15 @@ There is a grey column on the far left of the page. It contains a brief summary 
 ![Grey Column](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/grey_column.PNG)
 
 
-Next to the grey column, you will see a map in shades of red - the red shows the range of deaths in that county for the year range selected. There will be a tab where you can select years. To change the year shown, press the button to your desired year.
+To the right of the grey column and circled in red, you will see a map in shades of red - the reds indicate the intensity of deaths in that county for the year range selected. Immediately above the map are multiple rectangular buttons. To change the year range shown, press the button containing your desired years.
 
 ![Red Map](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/red_map.PNG)
 
 
-On the right of the map, you will see a graph. It shows trend-lines for the state you select and the trend for the nation. The green vertical line will move with the year. This allows you to see whether the state is above or below the national average in number of deaths per thousand for the selected cause of death from 2000-2017. 
+To the right of the map and circled in red, you will see a graph. It plots the trend-line for the selected state alongside the trend for the nation. The green vertical line will move with the year. Its purpose is to aid in visualizing whether the state is above or below the national average in the number of deaths per thousand for the selected cause of death from 2000-2017. 
 
 ![Green-Line Graph](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/green_line_graph.PNG)
 
 
-On the far right, you will see an arrow. Click to turn the page.
+On the far right and circled in red, There is an arrow. Click the arrow to turn the page.
 ![Turn Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/turn_page.PNG)
