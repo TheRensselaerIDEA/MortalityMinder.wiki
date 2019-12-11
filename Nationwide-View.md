@@ -10,7 +10,7 @@ Next, we will review the functionality of this page. On the top, you will see a 
 ![Grey Bar](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/grey_bar.PNG)
 
 
-There is a grey column on the far left of the page. It contains a brief summary of our app and some concise instructions.
+There is a grey column on the far left of the page. It contains a brief summary of our app and some concise instructions. In the picture below it is identified with a red outline.
 
 ![Grey Column](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/grey_column.PNG)
 
