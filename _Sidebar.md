@@ -2,7 +2,7 @@
  - [MORTALITYMINDER](Home)
 
 ## User Guide
- - [Overview Video](Overview Video)
+ - [Overview Video](Video Link and Transcript)
  - [Nationwide View](Nationwide)
  - [State View](State)
  - [Factor View](Factor)
