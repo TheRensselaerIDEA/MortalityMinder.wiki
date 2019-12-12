@@ -1,4 +1,4 @@
-The first thing we see is a brief description in the top left. It should tell you the state and cause of death selected, as well as giving you a brief summary of the elements on the page.
+The first thing we see is a brief description in the top left, it is circled in red. It tells you the state and cause of death selected, as well as giving you a brief summary of the elements on the page.
 
 ![Page 2 - 1](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_1.PNG)
 
@@ -6,18 +6,18 @@ Below the description, there is a map. This map displays the counties by their "
 
 ![Page 2 - 2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_2.PNG)
 
-On the top of the center portion, you will notice a map in shades of red. The red shown gives you an idea of the death rate in that county. For counties where data was missing, the values were imputed. This map is also interactive. If you click on one of the year buttons, it will change its' coloring to match the death rates for the particular year range that was selected.
+On the top of the center portion, you will notice a map in shades of red. The shades of red indicate the intensity of  death for a particular county. The key is also provided immedietly below. For counties where data was missing, the values were imputed. This map is also interactive. If you click on one of the year buttons, it will change its' coloring to match the death rates for the particular year range that was selected.
 
 ![Page 2 - 3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_3.PNG)
 
-On the bottom of the center portion, there is a line graph. This shows death rates for the cause selected for the clustered (or unclustered) counties. The blue line is the national average rate of death over time. The orange/red lines are the cluster average rates or individual county rates if there were not enough counties to cluster. If you wish to see an individual county, select it on the map in the bottom left.
+On the bottom of the center portion, there is a line graph. This shows death rates for the cause selected for the clustered (or unclustered) counties. The blue line is the national average rate of death over time. The orange/red lines are the cluster average rates, or individual county rates if there were not enough counties to cluster. If you wish to see an individual county, select it on the map in the bottom left.
 
 ![Page 2 - 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_4.PNG)
 
-On the far right side, you will see a lollipop chart. This shows the results from our Kendall Tau analysis. In other words, we can see the top fifteen social or economic factors related to out cause of death. If you hover your mouse over the round portion of one factor, a pop up with information should appear.
+On the far right side, you will see a lollipop chart. This shows the results from our Kendall Tau analysis. In other words, we can see the top fifteen social or economic factors related to our cause of death. If you hover your mouse over the round portion of one factor, a pop up with information should appear.
 
 ![Page 2 - 5](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_5.PNG)
 
-If you click on the round portion of a factor, it will take you to the next page, which will have an in-depth look at the factor you clicked on. If you simply wish to turn the page, the black arrow on the side should do the trick.
+If you click on the round portion of a factor, it will take you to the next page, which will have an in-depth look at the factor you clicked on. If you simply wish to turn the page, the blue arrow on the left will return you.
 
 ![Page 2 - 6](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_images/page2_6.PNG)
