@@ -1,8 +1,8 @@
 ## **Data Sources**
 
-The app relies mainly on two data sources:
+The app downloads data from two sources:
 
-* CDC WONDER Mortality Data
+* CDC WONDER Detailed Mortality Data 
 * County Health Ranking Social Determinants Data
 
 The county health ranking data set is the aggregation of multiple data set, which will be listed below.
