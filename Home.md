@@ -15,7 +15,7 @@ Age-specific mortality rates were calculated in three-year chunks for each cause
 https://github.com/TheRensselaerIDEA/MortalityMinder/wiki/data/
 
 
-We gathered factors addressing  health behaviors, clinical care, education, employment, social supports, community safety and physical environment domains from CHR. We filtered the original 168 factors from CHR.  to a set of approximately 70 factors that were relevant to at least one cause of death at the national level. We first kept only factors that were rates or other measurements that represented rates on  other measurements that did no directly reflect county population size.   Then we performed at factor association study to determine the associations with all 4 causes of mortality, 
+We gathered factors addressing  health behaviors, clinical care, education, employment, social supports, community safety and physical environment domains from CHR. We filtered the original 168 factors from CHR  to a set of approximately 70 factors that were relevant to at least one cause of death at the national level. We first kept only factors that were rates or other measurements that represented rates on  other measurements that did no directly reflect county population size.   Then we performed at factor association study to determine the associations with all 4 causes of mortality, 
 corrected for multiple hypothesis testing using the [Benjamin-Hochberg Method](https://link.springer.com/referenceworkentry/10.1007%2F978-1-4419-9863-7_1215).  Thus only potential relevant factors to at least one cause of death were deployed in the app.   
 
 
