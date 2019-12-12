@@ -1,8 +1,8 @@
-# Video Link
+## Video Link
 
-[![MortalityMinder Video](https://img.youtube.com/watch?v=bjjcin7KXaA/0.jpg)](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
+[![MortalityMinder Video](https://i.ytimg.com/vi/bjjcin7KXaA/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBs4oLmCH_A-h4CB_dAFgON9dXufA)](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
 
-# Transcript
+## Transcript
 
 ### Nationwide View
 
