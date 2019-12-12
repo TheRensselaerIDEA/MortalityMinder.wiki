@@ -8,6 +8,10 @@ A graph or two isn't showing up, what do I do?
 
 The loading is a taking a bit, is that normal?
 
-* Yes, although the loading time should not take longer than about 15 to 60 seconds.
+* Yes, although the loading time should not take longer than about 15 to 60 seconds. The selecting "United States" in the option, takes a bit longer.
+
+How to I find the factors associated with "United States"?
+ 
+* Select "United States" in the pull down menu at the top left of the page. "United States is the first choice"
 
 Let us know if you have any other questions...
