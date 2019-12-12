@@ -1,6 +1,11 @@
 ## Overview of Clustering and Other ML Methods Used
 
-### Clustering
+### County Risk Groups
+
+To address the challenge of providing impactful visualization and rigorous analysis, we used the strategy of categorizing the counties into **Risk Groups**.  For each state, we divide the counties into low, medium, and high risk groups based on
+
+Providing effective visualizations and analytics of the over 3000 counties 
+
 To analyze death rate(s) in a meaningful manner we chose to cluster our data using k-means clustering, although during Phase 1 Divisive Analysis (DIANA) Clustering was also shown to be somewhat effective for some parts of the data; R provides clustering functions for both k-means and DIANA. K-means basically tries to group data points into clusters that are the shortest distance from the other points in the cluster. Diana clusters by starting out in one giant cluster and then attempts to partition the data. For the mortality data of interest to MortalityMinder, both approaches produce similar numbers of clusters; k-means was selected because it is easier to add to clusters after we impute the data than with diana. For factors data we analyzed before we imputed. This is because the factors are used to impute the data and the imputed data is not reliable for analysis.
 
 ### Handling Small States
