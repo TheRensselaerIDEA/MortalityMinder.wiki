@@ -1,6 +1,9 @@
 # MORTALITYMINDER
-Mortality rates are rising in the United States with significant community and regional variations. MortalityMinder (MM) is a web-based visualization tool that enables interactive exploration of social, economic and geographic factors associated with premature mortality among mid-life adults ages 25-64 across the United States. Using authoritative data from the CDC and other sources, MM is a freely available, publicly-accessible, open-source, and easily maintained tool. It is designed to help healthcare payers, providers and policymakers at the national, state, county and community levels identify and address unmet healthcare needs, healthcare costs, and healthcare utilization.
+Mortality rates are rising in the United States with significant community and regional variations. MortalityMinder (MM) is a web-based visualization tool that enables interactive exploration of social, economic and geographic factors associated with premature mortality among mid-life adults ages 25-64 across the United States. Using authoritative data from the CDC and other sources, MM is a freely available, publicly-accessible, open-source, and easily maintained tool. The goal of MortalityMinder (MM) is to enable healthcare researchers, providers, payers, and policy makers to gain actionable insights into how, where, and why midlife mortality rates are rising in the United States (US).
+It is designed to help healthcare payers, providers and policymakers at the national, state, county and community levels identify and address unmet healthcare needs, healthcare costs, and healthcare utilization.
+The current deployed investigates deaths due to All Causes, Cancer Deaths, Cardiovascular Deaths, and Deaths of Despair (suicide, self harm and overdose).
 
+MM can be found at 
 - http://mortalityminder.idea.rpi.edu (primary site)
 - https://olyerickson.shinyapps.io/mortalityminder/ (backup site)
 
