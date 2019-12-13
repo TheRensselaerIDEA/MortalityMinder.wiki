@@ -36,6 +36,7 @@ R Shiny applications have two
 ### R Shiny: User Interface
 R shiny package provides tag function that allows users to manipulate HTML objects directly.
 So we can have CSS files and javascript files to style it just like normal web development.
+We have 4 pages in total that show 3 different perspectives of the analysis. 
 
 
 
