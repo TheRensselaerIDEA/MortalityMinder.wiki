@@ -17,10 +17,9 @@ The cause of death is selected based on the *ICD-10* code. Currently, the select
 
 ### Other Restrictions
 
-1. Aside from causes of death, only the records with age ranging from **25-64** are selected the reasons are as follows:
-(**Insert Detailed Reasons Here**)
+1. Aside from causes of death, only the records with age ranging from **25-64** are selected. The primary reason is to correspond with the paper published by Stein et.al. *"The Epidemic of Despair Among White Americans: Trends in the Leading Causes of Premature Death, 1999–2015"*, American Journal of Public Health, 107(10):1541–1547, 2017.
 
-2. The mortality rate is grouped in three-year chunks. The main reason is to avoid missing value problems. The website suppresses death numbers under 10 for privacy.  (**Insert Detailed Reasons Here**)
+2. The mortality rate is grouped in three-year chunks. The main reason is to avoid missing value problems. The website suppresses death numbers under 10 (in a single year) for privacy, so calculating rates over three year periods ensures more rates are reported.
 
 ## *County Health Ranking*
 
