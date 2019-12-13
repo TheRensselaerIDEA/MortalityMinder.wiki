@@ -28,11 +28,11 @@ MortalityMinder enables users to dynamically investigate county and regional var
 With MM, the user can visually explore the growth of mortality rates in the United States using county-level three-year averages from 2000-2017 and associated factors. For each choice of state, cause of death, factor, and county, the county, the app address has three views that each address a different question:
 What are the trends in midlife mortality rates for Deaths of Despair across the United States and in Ohio?
 
-- Nationwide View: What are the trends in midlife mortality rates for <cause of death> across the United States and in <state>
+- Nationwide View: What are the trends in midlife mortality rates for "Cause of Death" across the United States and in "State"?
 
-- State View: How do midlife mortality rates for <cause of death>  vary by county across <state> and why?
+- State View: How do midlife mortality rates for "Cause of Death"  vary by county across <state> and why?
 
- - Factor View: How are county-level social and economic factors associated with midlife mortality rates for <cause of death> in <state>?
+ - Factor View: How are county-level social and economic factors associated with midlife mortality rates for "Cause of Death" in "State"?
 
 The user can also answer these same question for the nation by picking "United States" as the state.
 A final "About" page provides an overview of the app and GitHub for details. 
