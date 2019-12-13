@@ -5,7 +5,7 @@ In this section, we will discuss the data layer of the app. It will be consisted
 
 Primarily there are two data sets used in this app: *CDC WONDER Detailed Mortality Data* and *County Health Ranking Social Determinants Data*. The former one is consisted only with county level mortality rate while the later one is actually an aggregation of several data sets.
 
-## Data sources
+## Data Sources
 
 ### CDC WONDER Mortality
 
