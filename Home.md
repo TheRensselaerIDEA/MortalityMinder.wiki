@@ -7,7 +7,7 @@ MM links and supporting info are at:
 - http://mortalityminder.idea.rpi.edu (primary site)
 - https://olyerickson.shinyapps.io/mortalityminder/ (backup site)
 - http://bit.ly/mortalityminder_video_final (Demonstration Video)
-- Mortality Minder Summary Slides
+- shorturl.at/nxyAX (Summary Slides)
 
 
 ## DATA UTILIZATION AND PREPARATION
