@@ -34,10 +34,7 @@ Before carrying out analysis and corresponding data visualization, we need to us
 
 For more information, please refer to the [Data Preparation](Data-Preparation) section below.
 
-### R Shiny: Server
-R Shiny applications have two 
-
-### R Shiny: User Interface
+### R Shiny: User Interface and Server
 R shiny package provides tag function that allows users to manipulate HTML objects directly.
 So we can have CSS files and javascript files to style it just like normal web development.
 We have 4 pages in total that show 3 different perspectives of the analysis: national wide view, state view, and factor view.
