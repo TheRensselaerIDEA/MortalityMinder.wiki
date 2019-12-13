@@ -3,9 +3,11 @@ Mortality rates are rising in the United States with significant community and r
 It is designed to help healthcare payers, providers and policymakers at the national, state, county and community levels identify and address unmet healthcare needs, healthcare costs, and healthcare utilization.
 
 
-MM can be found at 
+MM links and supporting info are at: 
 - http://mortalityminder.idea.rpi.edu (primary site)
 - https://olyerickson.shinyapps.io/mortalityminder/ (backup site)
+- Mortality Minder Demonstration Video
+- Mortality Minder Summary Slides
 
 
 ## DATA UTILIZATION AND PREPARATION
