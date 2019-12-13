@@ -2,6 +2,7 @@
 The visualizations for each page are dynamically created based on the choice of State, Cause of Death, County, and Factor using  standard R packages.  The maps are created using Leaflet.  
 
 # Nationwide View
+The plot for Nationwide Map is first generated with the selected cause-of-death in www/d3_animation.js, and then saved in the form of png by running national_map_generator.R. This procedure helps optimize the run-time of the app in a great extend. Whenever the users make changes on the data, the user should call national_map_generator to implement the changes on the map.(Note: running national_map_generator takes 5 to 10 minutes)
 
 ### Nationwide death rates (counties)
 
