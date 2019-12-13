@@ -1,10 +1,10 @@
-## Video Link
+## MortalityMinder Submission Video (Link)
 
 [![MortalityMinder Video](https://i.ytimg.com/vi/bjjcin7KXaA/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBs4oLmCH_A-h4CB_dAFgON9dXufA)](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
 
-[Click to watch](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
+[https://www.youtube.com/watch?v=bjjcin7KXaA](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
 
-## Transcript
+## MortalityMinder Video Transcript
 
 Mortality rates are going up in the United States, and we need to figure out what to do about it. So, we built an app to help understand mortality and the factors behind it at the national, county, and state levels.
 
