@@ -34,5 +34,10 @@ MORTALITYMINDER was deployed using R Shiny Server () on a CentOS 7 virtual serve
 R Shiny applications have two 
 
 ### R Shiny: User Interface
+R shiny package provides tag function that allows user to manipulate html object.
+In that way we can customize website layout the way we want it.
+
 
 ### Web Interface Framework: Fullpage.js
+This is a javascript library that fullscreen scrolling websites.
+MortalityMinder is based on landscape sliders functions of the package.
