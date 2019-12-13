@@ -35,7 +35,7 @@ What are the trends in midlife mortality rates for Deaths of Despair across the 
  - Factor View: How are county-level social and economic factors associated with midlife mortality rates for "Cause of Death" in "State"?
 
 The user can also answer these same question for the nation by picking "United States" as the state.
-A final "About" page provides an overview of the app and GitHub for details. 
+A final "About" page provides an overview of the app and link to resources such as GitHub for details. 
 
 
 MM clusters counties in each state, categorizing each county into high/medium/low mortality clusters; visualizes the geographic distribution of those clusters; and illustrates the mortality trends of those clusters and user-selected counties over time. MM does a similar analysis for the entire United States, only using six clusters.
