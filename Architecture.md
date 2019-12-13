@@ -39,5 +39,5 @@ In that way we can customize website layout the way we want it.
 
 
 ### Web Interface Framework: Fullpage.js
-This is a javascript library that fullscreen scrolling websites.
+This is a javascript library that creates fullscreen scrolling websites.
 MortalityMinder is based on landscape sliders functions of the package.
