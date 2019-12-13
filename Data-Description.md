@@ -5,6 +5,8 @@ The app uses downloads data from two sources:
 
 The county health ranking data set is the aggregation of multiple data set, which will be listed below.
 
+## *CDC WONDER*
+
 ### Grouping Variables for Query
 
 We group results by *State*, *County*, and *2013 Urbanization* for the table layout. Then we consider all states for analysis. We consider all genders, races, and Hispanic origin, but only for ages from *25-64*. We select years from 2000-2017 in six three-year-block (`2000-2002`, `2003-2005`, ..., `2015-2017`). We select all weekdays and places no matter if the body was autopsied. We choose four striking cause of death for our analysis, detailed below. 
@@ -20,7 +22,7 @@ The cause of death is selected based on the *ICD-10* code. Currently, the select
 
 2. The mortality rate is grouped in three-year chunks. The main reason is to avoid missing value problems. The website suppresses death numbers under 10 for privacy.  (**Insert Detailed Reasons Here**)
 
-## *+ County Health Ranking*
+## *County Health Ranking*
 
 The county health ranking data set contains all the social determinants data needed in this app. Though the data set is downloaded from a single website, it is actually an aggregation of multiple data sources like *CDC Wonder*. Below are the relevant links to *County Health Ranking* official downloading page and primary sources.
 
