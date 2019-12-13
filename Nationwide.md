@@ -1,6 +1,7 @@
 # Let's begin!
 
-To start, click on the hyperlinked logo on the top left of the page entitled: "MORTALITYMINDER". Following this, the site will navigate to the page called "Nationwide View". It looks like this:
+To get started we suggest you watch the "Overview Video".  
+Start up [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/), Please be patient the initial load may take a minute.  The site will navigate to the page called "Nationwide View". It looks like this:
 
 ![Landing Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/1.png)
 
