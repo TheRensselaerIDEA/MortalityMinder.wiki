@@ -8,8 +8,8 @@ MortalityMinder provides a compelling and engaging tool to investigate the socia
 
 - Provides county-level confirmation of trends and hypothesized causes.
 
--Yields insights that can be used to create region-specific interventions and best practices to meet unmet healthcare needs.
+- Yields insights that can be used to create region-specific interventions and best practices to meet unmet healthcare needs.
 
--Enables rigorous analysis of potential determinants of health by local, state, and national healthcare organizations to support development of programs, policies, and procedures to improve longevity.
+- Enables rigorous analysis of potential determinants of health by local, state, and national healthcare organizations to support development of programs, policies, and procedures to improve longevity.
 
 The (Video)[https://www.youtube.com/watch?v=kSRKtbRz2KM&feature=youtu.be] demonstrates Use Cases.
