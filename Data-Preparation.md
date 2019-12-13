@@ -1,5 +1,3 @@
-For more information about the data sources we used in the app, please refer to [`Data`](Data) section under `Developer's guide`.
-
 Before carrying out analysis and corresponding data visualization, we need to use *loaders* to transform the raw data files first. There are several reasons for doing this instead of importing the raw data files directly:
 
 * Common factors or identifiers, e.g. county names, have to have the same string representations as well as the same data types.
@@ -34,7 +32,7 @@ As all missing values were replaced, we convert the matrix back to a `data.frame
 
 ### *+ Feature Filtering*
 
-There is a mapping file, `/init/SocialDeterminants.csv`, and we gave short titles and marked features should not be included.  For example, we don't include any features related to mortality rates and features that are raw counts.
+There is a mapping file, `/init/SocialDeterminants.csv`, and we gave short titles and marked features should not be included, indicated by `Keep` column, where 0 denotes not including and 1 denotes including. For example, we don't include any features related to mortality rates and features that are raw counts.
 
 ### *+ Cause of Death Filtering*
 The cause of death is selected based on the *ICD-10* code. Currently, the selected causes of deaths are: Despair (F10-F19, X40-X49, X60-X84, Y10-Y19), Cancer(C00-C97), Cardiovascular Disease(I00-I99), Assault(X85-Y09), and a high-level overview of All-Cause of Death. 
