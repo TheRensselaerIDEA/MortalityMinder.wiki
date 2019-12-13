@@ -13,7 +13,7 @@ The county level mortality data is grouped in *three-year-block*. More detailed 
 
 To understand the major causes of mortality, we selected the leading causes of death and their definitions were take from Stein et.al. *"The Epidemic of Despair Among White Americans: Trends in the Leading Causes of Premature Death, 1999–2015"*, American Journal of Public Health, 107(10):1541–1547, 2017.
 
-This version of **MM** *(Mortality Minder)* focuses on midlife deaths attributed to leading causes of death including deaths of *Despair*, *Cardiovascular Diseases*, *Cancer* and *All Cause*, but the approach can be readily generalized to any health problem of interest.
+This version of *Mortality Minder* (**MM**) focuses on midlife deaths attributed to leading causes of death including deaths of *Despair*, *Cardiovascular Diseases*, *Cancer* and *All Cause*, but the approach can be readily generalized to any health problem of interest.
 
 Link to the mortality data website can be found here: [CDC WONDER Multiple Causes of Deaths](https://wonder.cdc.gov/mcd.html)
 
