@@ -20,4 +20,4 @@ Kendall Tau tests whether there is an association between a given and risk group
 
 After extensive experimentation, we selected Kendall Tau because it calculates non-parametric rank correlations  between the factors and risk groups. This yielded robust results across all state and cause of death choices.  There is no need to worry about the scale of the factors.  Using the correlation with the clusters instead of a the death rate at a single time point makes the results much more robust to noise the mortality rate estimates and imputations.  
 
-For each state and cause of death, we performed an association study of the 70 factors and risk groups to determine the correlation and significance of each factor.  Factors with p-values M 0.5 were deemed to be significant.    
+For each state and cause of death, we performed an association study of the 70 factors and risk groups to determine the correlation and significance of each factor.  We correct for multiple hypothesis testing using the Benjamini-Hochberg method to help eliminate false discoveries.. Factors with p-values  less than 0.05 were deemed to be significant.    
