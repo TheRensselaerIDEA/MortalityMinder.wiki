@@ -22,6 +22,7 @@
 ## Developer Guide 
  - [Architecture](Architecture)
  - [Data Sources](Data-Sources)
+ - [Data Preparation](Data-Preparation)
  - [Installation](Installation)
  - [Navigating the App](Navigating-the-App)
  - [Source control](Source-control)
