@@ -25,10 +25,14 @@ MORTALITYMINDER was deployed using R Shiny Server () on a CentOS 7 virtual serve
 *Discuss e.g. CDC WONDER selection and download; CHR selection and download*
 
 ### Data Loaders, Preparation and Imputation
-*Discuss github directory structure*
-*Discuss common function of "loader" files*
-*Discuss purpose of saving to `Rds` files (ie direct binary load of data)*
-*Discuss imputation: for what purpose and our strategy*
+
+Before carrying out analysis and corresponding data visualization, we need to use *loaders* to transform the raw data files first. There are several reasons for doing this instead of importing the raw data files directly:
+
+* Common factors or identifiers, e.g. county names, have to have the same string representations as well as the same data types.
+* Missing values should be either removed or imputed.
+* Not all of the social determinants data are relevant. So some filtering operations, either by algorithm or by hand, are needed.
+
+For more information, please refer to the *Data Preparation Section Under Developer Guide*
 
 ### R Shiny: Server
 R Shiny applications have two 
