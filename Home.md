@@ -6,7 +6,7 @@ It is designed to help healthcare payers, providers and policymakers at the nati
 MM links and supporting info are at: 
 - http://mortalityminder.idea.rpi.edu (primary site)
 - https://olyerickson.shinyapps.io/mortalityminder/ (backup site)
-- Mortality Minder Demonstration Video
+- http://bit.ly/mortalityminder_video_final (Demonstration Video)
 - Mortality Minder Summary Slides
 
 
