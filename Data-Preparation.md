@@ -32,7 +32,9 @@ As all missing values were replaced, we convert the matrix back to a `data.frame
 
 ## *Feature Filtering*
 
-There is a mapping file, `/init/SocialDeterminants.csv`, and we gave short titles and marked features should not be included, indicated by `Keep` column, where 0 denotes not including and 1 denotes including. For example, we don't include any features related to mortality rates and features that are raw counts.
+There is a mapping file, `/init/SocialDeterminants.csv`, and we gave short titles and marked features should not be included, indicated by `Keep` column, where 0 denotes not including and 1 denotes including. For example, we don't include any features related to mortality rates and features that are raw counts. 
+
+We filtered the original 168 factors from **CHR** to a set of approximately 70 factors that were relevant to at least one cause of death at the national level. We first kept only factors that were rates or other measurements that represented rates on other measurements that did no directly reflect county population size. Then we performed at factor association study to determine the associations with all 4 causes of mortality, corrected for multiple hypothesis testing using the Benjamin-Hochberg Method. Thus only potential relevant factors to at least one cause of death were deployed in the app.
 
 ## *Cause of Death Filtering*
 The cause of death is selected based on the *ICD-10* code. Currently, the selected causes of deaths are: Despair (F10-F19, X40-X49, X60-X84, Y10-Y19), Cancer(C00-C97), Cardiovascular Disease(I00-I99), Assault(X85-Y09), and a high-level overview of All-Cause of Death. 
