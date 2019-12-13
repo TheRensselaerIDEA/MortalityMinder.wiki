@@ -10,7 +10,7 @@
  - [MortalityMinder FAQs](FAQs)
 
 ## Methods
- - [Data Utilization and Preparation](Data-Processing)
+ - [Data Utilization and Preparation](Data-Utilization-and-Preparation)
  - [Analytics](Analytics)
  - [Visualizations](Visualizations)
  - [Open Source Architecture](Architecture)
