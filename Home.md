@@ -25,8 +25,21 @@ corrected for multiple hypothesis testing using the [Benjamin-Hochberg Method](h
 ## INNOVATION
 MortalityMinder enables users to dynamically investigate county and regional variations within mortality trends at the national, state, and local levels and the social determinants and other factors associated with these trends. MM prioritizes and visualizes the most significant factors associated with higher risks for each cause of death and allows the user to explore individual factors include its relation to the selected cause at a county level for each state and the distribution of those factors within each state.
 
-With MM, the user can visually explore the growth of mortality rates in the United States using county-level three-year averages from 2000-2017, providing both national and state views. For each cause of death, MM clusters counties in each state, categorizing each county into high/medium/low mortality clusters; visualizes the geographic distribution of those clusters; and illustrates the mortality trends of those clusters and user-selected counties over time. MM does a similar analysis for the entire United States, only using six clusters.
-The app determines the [correlation](https://en.wikipedia.org/wiki/Kendall_rank_correlation_coefficient) of social factors and visualizes the most significant, highlighting whether those factors are protective or destructive. Users can select individual factors to explore more deeply at the state level.
+With MM, the user can visually explore the growth of mortality rates in the United States using county-level three-year averages from 2000-2017 and associated factors. For each choice of state, cause of death, factor, and county, the county, the app address has three views that each address a different question:
+What are the trends in midlife mortality rates for Deaths of Despair across the United States and in Ohio?
+
+- Nationwide View: What are the trends in midlife mortality rates for <cause of death> across the United States and in <state>
+
+- State View: How do midlife mortality rates for <cause of death>  vary by county across <state> and why?
+
+ - Factor View: How are county-level social and economic factors associated with midlife mortality rates for <cause of death> in <state>?
+
+The user can also answer these same question for the nation by picking "United States" as the state.
+A final "About" page provides an overview of the app and GitHub for details. 
+
+
+MM clusters counties in each state, categorizing each county into high/medium/low mortality clusters; visualizes the geographic distribution of those clusters; and illustrates the mortality trends of those clusters and user-selected counties over time. MM does a similar analysis for the entire United States, only using six clusters.
+The app determines the [correlation](https://en.wikipedia.org/wiki/Kendall_rank_correlation_coefficient) of social factors and visualizes the most significant, highlighting whether those factors are protective or destructive. Users can select individual factors to explore more deeply at the state level. Teh app
 
 Demonstrations and user testing by our advisory panel of health care experts and other testers have shown that MortalityMinder is compelling and highly engaging. The page-oriented organization of the app lends itself to user-driven investigation and storytelling, like a highly interactive slideshow.
 
