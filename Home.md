@@ -86,5 +86,5 @@ The MortalityMinder Team would like to thank our advisory board, including Ms. A
 
 ## HOW TO CITE MORTALITYMINDER
 
-Kristin p. Bennett, John S. Erickson, Jose Figueroa, Karan Bhanot, Ross DeVito, Lilian Ngweta, ChristinavanHal, … Jackie Kim. (2019, December 13). "MortalityMinder: An R-based web app enabling healthcare researchers, providers, payers, and policy makers gain actionable insights into how, where, and why midlife mortality rates are rising in the United States (US)." (Version v1.0). Zenodo. http://doi.org/10.5281/zenodo.3575089 
+Kristin P. Bennett and John S. Erickson, "MortalityMinder: An R-based web app enabling healthcare researchers, providers, payers, and policy makers gain actionable insights into how, where, and why midlife mortality rates are rising in the United States (US)." (Version v1.0). http://doi.org/10.5281/zenodo.3575089 
 
