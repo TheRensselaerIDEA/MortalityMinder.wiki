@@ -1,5 +1,3 @@
-## **Data Sources**
-
 The app uses downloads data from two sources:
 
 * CDC WONDER Detailed Mortality Data 
@@ -7,32 +5,30 @@ The app uses downloads data from two sources:
 
 The county health ranking data set is the aggregation of multiple data set, which will be listed below.
 
-
-
-#### Grouping Variables for Query
+### Grouping Variables for Query
 
 We group results by *State*, *County*, and *2013 Urbanization* for the table layout. Then we consider all states for analysis. We consider all genders, races, and Hispanic origin, but only for ages from *25-64*. We select years from 2000-2017 in six three-year-block (`2000-2002`, `2003-2005`, ..., `2015-2017`). We select all weekdays and places no matter if the body was autopsied. We choose four striking cause of death for our analysis, detailed below. 
 
-#### Cause of Death Filtering
+### Cause of Death Filtering
 
 The cause of death is selected based on the *ICD-10* code. Currently, the selected causes of deaths are: Despair (F10-F19, X40-X49, X60-X84, Y10-Y19), Cancer(C00-C97), Cardiovascular Disease(I00-I99), Assault(X85-Y09), and a high-level overview of All-Cause of Death. The primary reason for choosing these causes of deaths is: (**Insert Detailed Reasons Here**).
 
-#### Other Restrictions
+### Other Restrictions
 
 1. Aside from causes of death, only the records with age ranging from **25-64** are selected the reasons are as follows:
 (**Insert Detailed Reasons Here**)
 
 2. The mortality rate is grouped in three-year chunks. The main reason is to avoid missing value problems. The website suppresses death numbers under 10 for privacy.  (**Insert Detailed Reasons Here**)
 
-### *+ County Health Ranking*
+## *+ County Health Ranking*
 
 The county health ranking data set contains all the social determinants data needed in this app. Though the data set is downloaded from a single website, it is actually an aggregation of multiple data sources like *CDC Wonder*. Below are the relevant links to *County Health Ranking* official downloading page and primary sources.
 
-#### **Download Links**
+### **Download Links**
 
 www.countyhealthrankings.org
 
-#### **Primary Sources and Links**
+### **Primary Sources and Links**
 
 * Census Population Estimates: https://www.census.gov/programs-surveys/popest.html
 * American Community Survey: https://www.census.gov/programs-surveys/acs
