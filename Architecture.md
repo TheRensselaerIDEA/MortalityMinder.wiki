@@ -32,7 +32,7 @@ Before carrying out analysis and corresponding data visualization, we need to us
 * Missing values should be either removed or imputed.
 * Not all of the social determinants data are relevant. So some filtering operations, either by algorithm or by hand, are needed.
 
-For more information, please refer to the *Data Preparation Section Under Developer Guide*
+For more information, please refer to the *Data Preparation Section* below.
 
 ### R Shiny: Server
 R Shiny applications have two 
