@@ -21,7 +21,7 @@
 
 ## Developer Guide 
  - [Architecture](Architecture)
- - [Data](Data)
+ - [Data Sources](Data Sources)
  - [Installation](Installation)
  - [Navigating the App](Navigating-the-App)
  - [Source control](Source-control)
