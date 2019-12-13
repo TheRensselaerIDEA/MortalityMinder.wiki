@@ -1,3 +1,6 @@
+
+The visualizations for each page are dynamically created based on the choice of State, Cause of Death, County, and Factor using  standard R packages.  The maps are created using Leaflet.  
+
 # Nationwide View
 
 ### Nationwide death rates (counties)
