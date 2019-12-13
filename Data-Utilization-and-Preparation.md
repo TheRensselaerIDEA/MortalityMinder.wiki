@@ -13,7 +13,7 @@ The county level mortality data is grouped in *three-year-block*. More detailed 
 
 To understand the major causes of mortality, we selected the leading causes of death and their definitions were take from Stein et al. *"The Epidemic of Despair Among White Americans: Trends in the Leading Causes of Premature Death, 1999–2015"*, American Journal of Public Health, 107(10):1541–1547, 2017.
 
-Link tp the website can be found here: [CDC WONDER Multiple Causes of Deaths](https://wonder.cdc.gov/mcd.html)
+Link to the website can be found here: [CDC WONDER Multiple Causes of Deaths](https://wonder.cdc.gov/mcd.html)
 
 #### ICD-10 Code
 The cause of death is selected based on the *ICD-10* code. Currently, the selected causes of deaths are: *Despair* (F10-F19, X40-X49, X60-X84, Y10-Y19), *Cancer* (C00-C97), *Cardiovascular Disease* (I00-I99), *Assault* (X85-Y09), and *All Cause* death as defined by CDC Wonder. Other causes of death could be added but care must be taken that they are prevalent enough so that CDC Wonder does not suppress rates for many counties. For less prevalent causes in the future, the mortality rates could be calculate for 4 or 5 year chunks, instead of 3, to ensure more reliable mortality rate estimation.
