@@ -23,37 +23,54 @@ corrected for multiple hypothesis testing using the [Benjamin-Hochberg Method](h
 
 
 ## INNOVATION
-MortalityMinder enables users to dynamically investigate county and regional variations within mortality trends at the national, state, and local levels and the social determinants and other factors associated with these trends. MM prioritizes and visualizes the most significant factors associated with higher risks for each cause of death and allows the user to explore individual factors include its relation to the selected cause at a county level for each state and the distribution of those factors within each state.
 
-With MM, the user can visually explore the growth of mortality rates in the United States using county-level three-year averages from 2000-2017 and associated factors. For each choice of state, cause of death, factor, and county, the county, the app address has three views that each address a different question:
-What are the trends in midlife mortality rates for Deaths of Despair across the United States and in Ohio?
 
-- Nationwide View: What are the trends in midlife mortality rates for "Cause of Death" across the United States and in "State"?
+MortalityMinder (MM) dramatically illustrates midlife mortality rate increases reported in (Wolf and Schoomaker, JAMA 2019), while providing greater insight into community-level variations and their associated factors to help determine remedies. Using authoritative data from the CDC and other sources, MM is designed to help health policy decision makers in the public and private sectors identify and address unmet healthcare needs, healthcare costs, and healthcare utilization. Innovative analysis divides counties into risk groups for visualization and correlation analysis using K-Means clustering and Kendall correlation. For each State and Cause of Death, MM dynamically creates three analysis and visualization infographics each address a different question:
+
+- Nationwide View: What are the trends in midlife mortality rates for "Cause of Death" across the United States and in "State"? Nationwide View reveals midlife mortality rates through time and compares state and national trends.
 
 - State View: How do midlife mortality rates for "Cause of Death"  vary by county across <state> and why?
+State View categorizes counties into risk groups based on their midlife mortality rates over time. The app determines correlations of factors to risk groups and visualizes the most significant protective and destructive factors.
 
- - Factor View: How are county-level social and economic factors associated with midlife mortality rates for "Cause of Death" in "State"?
+ - Factor View: How are county-level social and economic factors associated with midlife mortality rates for "Cause of Death" in "State"? Factor View enables users to explore individual factors including their relation to the selected cause at a county level for each state and the distribution of those factors within each state.
 
-The user can also answer these same question for the nation by picking "United States" as the state.
-A final "About" page provides an overview of the app and link to resources such as GitHub for details. 
+View at national and county-levels are included as well. Selecting 'United States' for State initiates nationwide analysis.  MM prioritizes and visualizes the most significant factors associated with higher risks for each cause of death and allows the user to explore individual factors include its relation to the selected cause at a county level for each state and the distribution of those factors within each state.
 
-
-MM clusters counties in each state, categorizing each county into high/medium/low mortality clusters; visualizes the geographic distribution of those clusters; and illustrates the mortality trends of those clusters and user-selected counties over time. MM does a similar analysis for the entire United States, only using six clusters.
-The app determines the [correlation](https://en.wikipedia.org/wiki/Kendall_rank_correlation_coefficient) of social factors and visualizes the most significant, highlighting whether those factors are protective or destructive. Users can select individual factors to explore more deeply at the state level. Teh app
-
-Demonstrations and user testing by our advisory panel of health care experts and other testers have shown that MortalityMinder is compelling and highly engaging. The page-oriented organization of the app lends itself to user-driven investigation and storytelling, like a highly interactive slideshow.
+Demonstrations and usability testing by our advisory panel of health care experts and other testers have shown that MortalityMinder is compelling and highly engaging. The page-oriented organization of the app lends itself to user-driven investigation and storytelling, like a highly interactive slideshow.
 
 ## INSIGHTS
-MortalityMinder provides striking insights into the disturbing rise in 'Deaths of Despair' due to suicide, overdose, and self-harm. The app was inspired by ['Mortality and morbidity in the 21st century'](https://www.ncbi.nlm.nih.gov/pubmed/29033460) (Case and Dean, 2017) which described the disturbing rise in mortality rates by 'deaths of despair.' The app highlights significant disparities in mortality rates between counties across and within states with both common and distinct associated factors. Such insight can be used to create regional specific interventions and determine best practices.
 
-MortalityMinder further provides a county-level confirmation of the trends and hypothesized causes in ['Life Expectancy and Mortality Rates in the United States, 1959-2017'](https://jamanetwork.com/journals/jama/article-abstract/2756187) (Woof and Schoomaker 2019). MM shows, however, that rates due to other causes including cancer, cardiovascular disease and all causes are also on the rise. MM confirms the midlife mortality rate increases in (Woolf and Schoomaker), but it provides much greater insight into community-level variations and their associated factors that may be actionable.
+MortalityMinder provides a compelling and engaging tool to investigate the social and economic determinants of mortality. MM:
 
-## DESIGN AND DEVELOPMENT
-The focus of MortalityMinder development from July 2019 thru December 2019 was on data source identification for multiple causes, beyond our Phase 1 example of 'Deaths of Despair'; social factor selection; refinement of our analytic techniques; expansion of our visualization choices; implementation of our interactive, web-based framework; and refinement of the user experience, with input from our external experts, student graphic designers, and a formal usability study.
+- Documents the disturbing rise in midlife Deaths of Despair due to suicide, overdose, and self-harm and other national/regional increases in midlife mortality rates due to All Causes, Cancer, and Cardiovascular Disease.
 
-The team's overarching development objective, beyond analytical credibility, was to provide a compelling and engaging tool for health policy and other decision-makers. MortalityMinder can be used as an investigative tool, but may also be used for interactive storytelling, e.g. for lectures on mortality across the United States.
+- Highlights potential social determinants through statistical analysis of factors associated with disparities in regional trends in midlife mortality rates.
 
-## IMPLEMENTATION AND DEPLOYMENT
+- Provides county-level confirmation of trends and hypothesized causes.
+
+- Yields insights that can be used to create region-specific interventions and best practices to meet unmet healthcare needs.
+
+- Enables rigorous reproducible analysis of potential determinants of health by local, state, and national healthcare organizations to support development of programs, policies, and procedures to improve longevity.
+
+## Implementation and Deployment 
+
+MortalityMinder is an open-source R project freely available with full documentation via a GitHub repository.
+R was chosen for its powerful environment for statistical computing and graphics using standard packages.
+
+- MM utilizes the R Shiny and FullPage Javascript frameworks for web interactivity.
+Source data preparation is documented on the GitHub Wiki. Data Loader scripts enable new data sources and preparations to be easily incorporated. Data may be downloaded under 'DOWNLOAD SOURCE DATA'.
+Missing county mortality rates are imputed using state-wide rates and Amelia R Package.
+
+ - MM can be run from the public web locations or installed locally.
+
+- Code is easily customized, extended, and maintained. The app continuously evolves in an agile framework to incorporate user feedback and introductions of new data streams, analyses, visualization, and health care problems.
+
+- App design based on formal usability study of 20+ users and recommendations from our advisory board of healthcare and design professionals.
+
+- The innovative visualizations and analytics in MortalityMinder can be adapted into other applications or formats by using the provided code and data.
+
+The focus of MortalityMinder development from July 2019 thru December 2019 was on data source identification for multiple causes, beyond our Phase 1 example of 'Deaths of Despair'; social factor selection; refinement of our analytic techniques; expansion of our visualization choices; implementation of our interactive, web-based framework; and refinement of the user experience, with input from our external experts, graphic designers, media experts and a formal usability study.
+
 MortalityMinder is currently published via two publicly-accessible web locations. Our open-source R code is freely available via a [github repository](https://github.com/TheRensselaerIDEA/MortalityMinder). Source data and generated results may be downloaded from within the app. MM developed using the [R language and environment for statistical computing and graphics](https://www.r-project.org/about.html), incorporating best practices and using well-known packages whenever possible. Data Loader scripts enable additional years and types of data to be easily integrated. The result is a robust, extensible package that can be maintained and grown over time as either an open-source package or within organizations such as AHRQ.
 
 MM can be run from the public web locations; no user installation is required to test the application. Alternatively, the GitHub repository may be cloned and run immediately in the user's [RStudio environment (https://rstudio.com/), either on a server or on a personal machine.
@@ -63,5 +80,5 @@ MM utilizes the [R Shiny platform](https://shiny.rstudio.com/) for web interacti
 ## ACKNOWLEDGEMENTS
 MortalityMinder was created by undergraduate and graduate students in the Health Analytics Challenge Lab at Rensselaer Polytechnic Institute with generous support from the United Health Foundation and the Rensselaer Institute for Data Exploration and Applications (IDEA). MortalityMinder was directed by Kristin P. Bennett and John S. Erickson.
 
-The MortalityMinder Team would like to thank our advisory board, including Ms. Anne Yau, United Health Foundation; Dr. Dan Fabius, Continuum Health; Ms. Melissa Kamal, New York State Department of Health; and Dr. Tom White, Capital District Physicians' Health Plan (CDPHP).
+The MortalityMinder Team would like to thank our advisory board, including Ms. Anne Yau, United Health Foundation; Dr. Dan Fabius, Continuum Health; Ms. Melissa Kamal, New York State Department of Health; and Dr. Tom White, Capital District Physicians' Health Plan (CDPHP). We would also like to thank the communication and design professionals that help with design: 
 
