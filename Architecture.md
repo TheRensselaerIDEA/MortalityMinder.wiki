@@ -34,8 +34,9 @@ MORTALITYMINDER was deployed using R Shiny Server () on a CentOS 7 virtual serve
 R Shiny applications have two 
 
 ### R Shiny: User Interface
-R shiny package provides tag function that allows users to manipulate HTML objects.
-In that way we can customize website layout the way we want it.
+R shiny package provides tag function that allows users to manipulate HTML objects directly.
+So we can have CSS files and javascript files to style it just like normal web development.
+
 
 
 ### Web Interface Framework: Fullpage.js
