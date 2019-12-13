@@ -46,8 +46,7 @@ MM can be run from the public web locations; no user installation is required to
 MM utilizes the [R Shiny platform](https://shiny.rstudio.com/) for web interactivity; most of the visualizations presented in MM are generated in real-time based on data loaded when the app is launched. Data analysts and software engineers familiar with the R language and reactive coding via Shiny will have no problem customizing the code as required. MM's overall web layout utilizes a [standard Javascript UI framework](https://alvarotrigo.com/fullPage/) which is easily customized to modify the overall style of the app.
 
 ## ACKNOWLEDGEMENTS
-MortalityMinder was created by undergraduate participants in the Data INCITE Lab at [Rensselaer Polytechnic Institute](http://rpi.edu) with support from the [United Health Foundation](https://www.unitedhealthfoundation.org/) and the [Rensselaer Institute for Data Exploration and Applications](https://idea.rpi.edu/). MortalityMinder development was directed by Kristin P. Bennett and John S. Erickson.
+MortalityMinder was created by undergraduate and graduate students in the Health Analytics Challenge Lab at Rensselaer Polytechnic Institute with generous support from the United Health Foundation and the Rensselaer Institute for Data Exploration and Applications (IDEA). MortalityMinder was directed by Kristin P. Bennett and John S. Erickson.
 
-The MortalityMinder Team would like to thank Jim Hendler, Director, The Rensselaer IDEA, and Curt Breneman, Dean of the School of Science at Rensselaer for their support and encouragement.
-Please send questions and comments about MortalityMinder to: [erickj4@rpi.edu](mailto:erickj4@rpi.edu).
+The MortalityMinder Team would like to thank our advisory board, including Ms. Anne Yau, United Health Foundation; Dr. Dan Fabius, Continuum Health; Ms. Melissa Kamal, New York State Department of Health; and Dr. Tom White, Capital District Physicians' Health Plan (CDPHP).
 
