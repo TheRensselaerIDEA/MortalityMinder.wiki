@@ -82,5 +82,9 @@ MM utilizes the [R Shiny platform](https://shiny.rstudio.com/) for web interacti
 ## ACKNOWLEDGEMENTS
 MortalityMinder was created by undergraduate and graduate students in the Health Analytics Challenge Lab at Rensselaer Polytechnic Institute with generous support from the United Health Foundation and the Rensselaer Institute for Data Exploration and Applications (IDEA). MortalityMinder was directed by Kristin P. Bennett and John S. Erickson.
 
-The MortalityMinder Team would like to thank our advisory board, including Ms. Anne Yau, United Health Foundation; Dr. Dan Fabius, Continuum Health; Ms. Melissa Kamal, New York State Department of Health; and Dr. Tom White, Capital District Physicians' Health Plan (CDPHP). We would also like to thank the communication and design professionals that help with design: 
+The MortalityMinder Team would like to thank our advisory board, including Ms. Anne Yau, United Health Foundation; Dr. Dan Fabius, Continuum Health; Ms. Melissa Kamal, New York State Department of Health; and Dr. Tom White, Capital District Physicians' Health Plan (CDPHP). We would also like to thank the communication and design professionals that help with design, 
+
+## HOW TO CITE MORTALITYMINDER
+
+Kristin p. Bennett, John S. Erickson, Jose Figueroa, Karan Bhanot, Ross DeVito, Lilian Ngweta, ChristinavanHal, … Jackie Kim. (2019, December 13). "MortalityMinder: An R-based web app enabling healthcare researchers, providers, payers, and policy makers gain actionable insights into how, where, and why midlife mortality rates are rising in the United States (US)." (Version v1.0). Zenodo. http://doi.org/10.5281/zenodo.3575089 
 
