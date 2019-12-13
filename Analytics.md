@@ -10,7 +10,7 @@ The risk groups are found by clustering the counties together using the k-means 
    
 
 
-### Handling Small States
+### Handling States with Few Counties
 If a state has six or less counties (i.e. Delaware, Hawaii, and Rhode Island), then it was not clustered at all and becomes an exception case. Exception were handled separately in parts of the app. For example, the trend chart on the State View,  shows the mortality rate by county and not the mean mortality rate for cluster (both are over several years). The factor distribution maps also do not exist because there are no clusters for us to map. The box-plots become a single line (there is only one value per social determinant per county, so this is mathematically correct) and the county mortality rate versus factors dot plot below it does not show clusters (the clusters do not exist).
 
 ### Correlation Analysis
