@@ -1,8 +1,8 @@
 ## MortalityMinder Submission Video (Link)
 
-[![MortalityMinder Video](https://i.ytimg.com/vi/bjjcin7KXaA/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBs4oLmCH_A-h4CB_dAFgON9dXufA)](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
+[![MortalityMinder Video](https://i.ytimg.com/vi/bjjcin7KXaA/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBs4oLmCH_A-h4CB_dAFgON9dXufA)](http://bit.ly/mortalityminder_video_final "MortalityMinder Final (Dec 2019)")
 
-[https://www.youtube.com/watch?v=bjjcin7KXaA](https://www.youtube.com/watch?v=bjjcin7KXaA "MortalityMinder Final (Dec 2019)")
+[http://bit.ly/mortalityminder_video_final](http://bit.ly/mortalityminder_video_final "MortalityMinder Final (Dec 2019)")
 
 ## MortalityMinder Video Transcript
 
