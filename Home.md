@@ -1,5 +1,5 @@
 # MORTALITYMINDER
-Mortality rates are rising in the United States with significant community and regional variations. MortalityMinder (MM) is a web-based visualization tool that enables interactive exploration of social, economic and geographic factors associated with premature mortality among mid-life adults ages 25-64 across the United States. Using authoritative data from the CDC and other sources, MM is a freely available, publicly-accessible, open-source, and easily maintained tool. The goal of MortalityMinder (MM) is to enable healthcare researchers, providers, payers, and policy makers to gain actionable insights into how, where, and why midlife mortality rates are rising in the United States (US).
+Mortality rates are rising in the United States with significant community and regional variations. MortalityMinder (MM) is a web-based visualization tool that enables interactive exploration of social, economic and geographic factors associated with premature mortality among mid-life adults ages 25-64 across the United States. Using authoritative data from the CDC and other sources, MM is a freely available, publicly-accessible, open source, and easily maintained tool. The goal of MortalityMinder (MM) is to enable healthcare researchers, providers, payers, and policy makers to gain actionable insights into how, where, and why midlife mortality rates are rising in the United States (US).
 It is designed to help healthcare payers, providers and policymakers at the national, state, county and community levels identify and address unmet healthcare needs, healthcare costs, and healthcare utilization.
 
 
@@ -54,7 +54,7 @@ MortalityMinder provides a compelling and engaging tool to investigate the socia
 
 ## Implementation and Deployment 
 
-MortalityMinder is an open-source R project freely available with full documentation via a GitHub repository.
+MortalityMinder is an open source R project freely available with full documentation via a GitHub repository.
 R was chosen for its powerful environment for statistical computing and graphics using standard packages.
 
 - MM utilizes the R Shiny and FullPage Javascript frameworks for web interactivity.
@@ -71,7 +71,7 @@ Missing county mortality rates are imputed using state-wide rates and Amelia R P
 
 The focus of MortalityMinder development from July 2019 thru December 2019 was on data source identification for multiple causes, beyond our Phase 1 example of 'Deaths of Despair'; social factor selection; refinement of our analytic techniques; expansion of our visualization choices; implementation of our interactive, web-based framework; and refinement of the user experience, with input from our external experts, graphic designers, media experts and a formal usability study.
 
-MortalityMinder is currently published via two publicly-accessible web locations. Our open-source R code is freely available via a [github repository](https://github.com/TheRensselaerIDEA/MortalityMinder). Source data and generated results may be downloaded from within the app. MM developed using the [R language and environment for statistical computing and graphics](https://www.r-project.org/about.html), incorporating best practices and using well-known packages whenever possible. Data Loader scripts enable additional years and types of data to be easily integrated. The result is a robust, extensible package that can be maintained and grown over time as either an open-source package or within organizations such as AHRQ.
+MortalityMinder is currently published via two publicly-accessible web locations. Our open source R code is freely available via a [github repository](https://github.com/TheRensselaerIDEA/MortalityMinder). Source data and generated results may be downloaded from within the app. MM developed using the [R language and environment for statistical computing and graphics](https://www.r-project.org/about.html), incorporating best practices and using well-known packages whenever possible. Data Loader scripts enable additional years and types of data to be easily integrated. The result is a robust, extensible package that can be maintained and grown over time as either an open source package or within organizations such as AHRQ.
 
 MM can be run from the public web locations; no user installation is required to test the application. Alternatively, the GitHub repository may be cloned and run immediately in the user's [RStudio environment (https://rstudio.com/), either on a server or on a personal machine.
 
