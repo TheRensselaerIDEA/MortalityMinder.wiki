@@ -1,7 +1,8 @@
 # Let's begin!
 
-To get started we suggest you watch the "Overview Video".  
-Start up [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/), Please be patient the initial load may take a minute.  The site will navigate to the page called "Nationwide View". It looks like this:
+To get started we suggest you watch the "Overview Video".  As an Open Source project,  MortalityMinder is evolving rapidly based on user feedback, so the video represents a prior version.  But the basic ideas organization still holds. 
+
+Start up [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/) and you will see the latest version.  Please be patient the initial load may take a minute.  The site will navigate to the page called "Nationwide View". It looks like this:
 
 ![Landing Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/1.png)
 
