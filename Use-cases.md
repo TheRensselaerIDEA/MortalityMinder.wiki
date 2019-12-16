@@ -14,6 +14,6 @@ MortalityMinder provides a compelling and engaging tool to investigate the socia
 
 The (Video)[https://www.youtube.com/watch?v=kSRKtbRz2KM&feature=youtu.be] demonstrates Use Cases.
 
-** Community-Contributed Use Cases
+**Community-Contributed Use Cases
 
 We welcome your suggestions for possible use cases! 
