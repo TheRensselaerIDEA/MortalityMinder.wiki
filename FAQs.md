@@ -14,4 +14,8 @@ How to I find the factors associated with "United States"?
  
 * Select "United States" in the pull down menu at the top left of the page. "United States is the first choice"
 
+How can I contribute to MortalityMinder Development?
+
+* We'd be happy to have external contributors! Please contact erickj4@rpi.edu or bennek@rpi.edu 
+
 Let us know if you have any other questions...
