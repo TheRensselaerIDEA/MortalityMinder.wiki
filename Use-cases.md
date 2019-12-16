@@ -13,3 +13,7 @@ MortalityMinder provides a compelling and engaging tool to investigate the socia
 - Enables rigorous analysis of potential determinants of health by local, state, and national healthcare organizations to support development of programs, policies, and procedures to improve longevity.
 
 The (Video)[https://www.youtube.com/watch?v=kSRKtbRz2KM&feature=youtu.be] demonstrates Use Cases.
+
+** Community-Contributed Use Cases
+
+We welcome your suggestions for possible use cases! 
