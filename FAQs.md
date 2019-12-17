@@ -21,5 +21,6 @@
 *How can I contribute to MortalityMinder Development?*
 
 * We'd be happy to have external contributors! Please contact erickj4@rpi.edu or bennek@rpi.edu 
+* Please feel free to make suggestions via the github [Issues](https://github.com/TheRensselaerIDEA/MortalityMinder/issues) section.
 
 *Let us know if you have any other questions...*
