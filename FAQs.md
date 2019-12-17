@@ -6,13 +6,14 @@
 
 * First, try restarting the app. The app has occasional issues and probably a few bugs. Please let us know in GitHub.
 
-*The loading is a taking a bit, is that normal?*
+*Loading seems to take a long time, is that normal?*
 
-* Yes, although the loading time should not take longer than about 15 to 60 seconds. The selecting "United States" in the option, takes a bit longer.
+* Yes, although the loading time should not take longer than about 15 to 30 seconds.
+* The update after selecting "United States" from the **State** selector takes longer than selecting another state
 
 *How to I find the factors associated with "United States"?*
  
-* Select "United States" in the pull down menu at the top left of the page. "United States is the first choice"
+* Select "United States" in the pull down menu at the top right of the page. "United States" is the first choice on the list. 
 
 *I think MortalityMinder has a bug. How do I let you know?*
 
