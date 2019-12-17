@@ -16,7 +16,7 @@
 
 *I think MortalityMinder has a bug*
 
-Submit an issue in the github [Issues](https://github.com/TheRensselaerIDEA/MortalityMinder/issues) section.
+* Submit an issue in the github [Issues](https://github.com/TheRensselaerIDEA/MortalityMinder/issues) section.
 
 *How can I contribute to MortalityMinder Development?*
 
