@@ -14,6 +14,10 @@
  
 * Select "United States" in the pull down menu at the top left of the page. "United States is the first choice"
 
+*I think MortalityMinder has a bug*
+
+Submit an issue in the github [Issues](https://github.com/TheRensselaerIDEA/MortalityMinder/issues) section.
+
 *How can I contribute to MortalityMinder Development?*
 
 * We'd be happy to have external contributors! Please contact erickj4@rpi.edu or bennek@rpi.edu 
