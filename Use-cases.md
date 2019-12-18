@@ -15,7 +15,8 @@ MortalityMinder provides a compelling and engaging tool to investigate the socia
 The [Overview Video](https://www.youtube.com/watch?v=kSRKtbRz2KM&feature=youtu.be) demonstrates some use cases.
 
 **Use Case Structure**
-From [Use Cases vs User Stories in Agile Development](https://www.boost.co.nz/blog/2012/01/use-cases-or-user-stories)* A use case is a description of a set of interactions between a system and and one or more actors (where ‘actor’ can be people, or other systems: for example, both online shoppers and PayPal can be actors). They are usually created as documents, and generally include this kind of information:
+
+From [Use Cases vs User Stories in Agile Development](https://www.boost.co.nz/blog/2012/01/use-cases-or-user-stories): A use case is a description of a set of interactions between a system and and one or more actors (where ‘actor’ can be people, or other systems: for example, both online shoppers and PayPal can be actors). They are usually created as documents, and generally include this kind of information:
 
 * Use case title
 * Rationale/description/goal
