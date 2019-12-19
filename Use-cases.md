@@ -18,7 +18,7 @@ The [Overview Video](https://www.youtube.com/watch?v=kSRKtbRz2KM&feature=youtu.b
 
 **Detailed Use Cases**
 
-* *Links to use cases documents here...*
+* *Links to use case documents here...*
 
 **Creating Use Cases: Use Case Structure**
 
