@@ -1,7 +1,7 @@
-# Page Text
+# "About Page" Contents
 
 ![about 1](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/about-1.png)
-The text on this page gives an overview of the project. This includes information on the project's objective, the data used, and the implementation.
+The text on this page provides an overview of the MortalityMinder application, including information on the app's objective, the data used, and its implementation.
 
 # Data Downloads
 
