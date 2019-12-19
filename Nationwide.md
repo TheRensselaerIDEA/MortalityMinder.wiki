@@ -36,7 +36,7 @@ The line plot to the right of the map plots mortality rates through time for the
 
 ![5](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/5.png)
 
-### Navigating to Other View
+## Navigating to Other Views
 
 To move sequentially between views in MortalityMinder, users can use the arrows on either side of the page or a swipe horizontally. The bottom four dots can be used to jump directly to a page.
 
