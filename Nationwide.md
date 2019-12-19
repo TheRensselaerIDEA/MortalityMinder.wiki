@@ -1,22 +1,43 @@
-# Let's begin!
+# Nationwide View
 
-To get started we suggest you watch the "Overview Video".  As an Open Source project,  MortalityMinder is evolving rapidly based on user feedback, so the video represents a prior version.  But the basic ideas and organization still holds. 
-
-Start up [https://mortalityminder.idea.rpi.edu/](https://mortalityminder.idea.rpi.edu/) and you will see the latest version.  Please be patient the initial load may take a minute.  The site will navigate to the page called "Nationwide View". It looks like this:
+When you visit the [MortaltyMinder website](https://mortalityminder.idea.rpi.edu/), the site will begin on the Nationwide View shown below. This page introduces MortalityMinder and begins a user's experience with examining mortality trends at a national level.
 
 ![Landing Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/1.png)
 
-Next, we will review the functionality of this page. On the top, you will see a grey bar. To the right of the grey bar, there will be a state name. To the right of the state name, there will be a cause of death. For the state name and cause of death, you can click the drop-down to change the parameter.    
+## Functionality 
 
-![2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/2.PNG)
-There is a grey column on the far left of the page. It contains a brief summary of our app and some concise instructions. In the picture below it is identified with a red outline.
+### MortalityMinder Overview
+
+The grey column on the left of the page contains a brief summary of our app and some concise instructions.
 
 ![3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/3.png)
-To the right of the grey column and circled in red, you will see a map in shades of red - the reds indicate the intensity of deaths in that county for the year range selected. Immediately above the map are multiple rectangular buttons. To change the year range shown, press the button containing your desired years.
+
+### Nationwide Mortality Trends
+
+The U.S. map in the center of the page displays mortality rates at the county level across the nation for a selected time period and mortality type. Darker reds indicate higher mortality rates.
 
 ![4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/4.PNG)
-To the right of the map and circled in red, you will see a graph. It plots the trend-line for the selected state alongside the trend for the nation. The green vertical line will move with the year. Its purpose is to aid in visualizing whether the state is above or below the national average in the number of deaths per thousand for the selected cause of death from 2000-2017. 
+
+#### Death Cause Selection
+
+Users can select a cause of death from the dropdown in the upper-right navigation bar to have MortalityMinder use the respective mortality rates application-wide. On this page, the map and line plot will be updated to match the selection. This navigation bar is static between all pages. 
+
+#### State Selection
+
+The upper-right navigation bar can also be used to select which state to use application-wide. In this view, state selection updates which state's mortality rates are displayed in orange in the line plot. This line plot displays the selected state's mortality rate and the nationwide mortality rate through time.
+
+![2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/2.PNG)
+
+#### Mortality Over Time
+
+Immediately above the map are multiple rectangular buttons. Users can select which time period the map is displaying with these buttons. This will also update the vertical green marker on the line plot to the corresponding time period.
+
+The line plot to the right of the map plots mortality rates through time for the selected state and the whole nation. Its purpose is to aid in comparing the nationwide and state mortality rates through time.
 
 ![5](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/5.png)
-On the far right and circled in red, there is an arrow. Click the arrow to turn the page.
+
+### Navigating to Other View
+
+To move sequentially between views in MortalityMinder, users can use the arrows on either side of the page or a swipe horizontally. The bottom four dots can be used to jump directly to a page.
+
 ![Turn Page](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/6.png)
