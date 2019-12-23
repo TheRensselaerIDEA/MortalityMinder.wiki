@@ -12,7 +12,9 @@ The box in the upper left provides text describing the selected factor, its sour
 
 For the selected factor, a definition and longer description are given. To read more, users can click on the link given as the text source to be taken to a page containing more in-depth information. The source of the data is also displayed, and the displayed name acts as a link to the source website.
 
-![factor 6](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/factor-6.png)
+Below this, the Kendall correlation of the selected factor with the selected mortality is given. This is calculated for the selected state or entire country based on what is selected in the state drop-down (in the upper-right navigation bar). The p-value of this correlation is also given. The relationship between the factor and mortality will be listed as statistically significant when the p-value is less than 0.05.
+
+![factor 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/factor-4.PNG)
 
 ### County Factor Map
 
@@ -30,14 +32,18 @@ Mousing-over a factor's circle will still give you a brief description of that f
 
 ![factor 1](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/factor-1.PNG)
 
-Here, we have a standard box-plot. It has nothing to click.
+### Risk Group Box Plots
+
+The box plot in the upper middle section shows each risk group's distribution with respect to the selected factor.
 
 ![factor 2](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/factor-2.PNG)
 
-Here we have the dot plot, there is also nothing to click here. Each dot represents a county.
+### Factor Against Mortality Plot
+
+In the lower middle section, the selected factor is plotted against the selected mortality rate.
+
+When a state is selected, this plot is a scatter plot in which each county is a dot. The dots are colored by risk group. Mousing over a dot pops up the name of the county that dot represents.
+
+When "United States" is selected in the state drop-down, this plot is a 2-D density plot. Each of the 6 nationwide risk groups is represented with a different color.
 
 ![factor 3](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/factor-3.PNG)
-
-Here we have an in-depth description of our selected factor and some key statistics below the description. We'll get back to all of the drop-down menus
-
-![factor 4](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/www/ref_img_latest/factor-4.PNG)
