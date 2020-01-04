@@ -18,7 +18,7 @@ The [Overview Video](https://www.youtube.com/watch?v=kSRKtbRz2KM&feature=youtu.b
 
 **Detailed Use Cases**
 
-* *Links to use case documents here...*
+* [Deaths of Despair](https://github.com/TheRensselaerIDEA/MortalityMinder/blob/master/use_cases/Case%20Study_%20Deaths%20of%20Despair%20in%20the%20United%20States.pdf) (PDF)
 
 **Creating Use Cases: Use Case Structure**
 
